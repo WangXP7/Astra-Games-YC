@@ -5,7 +5,178 @@
   tags: ["射击", "破坏", "3D"]
   status: "可玩"
   added: "2026-12-13"
-  note: "火箭筒破坏城市"
+  note: "用火箭筒破坏城市"
+
+- id: "c1-002"
+  collection: 1
+  title: "看小村庄自己长大"
+  url: "https://mossmere.netlify.app"
+  tags: ["模拟", "观察", "休闲"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "观察小村庄自行发展"
+
+- id: "c1-003"
+  collection: 1
+  title: "飞越水墨山水"
+  url: "https://flowith-ai.github.io/OpenShanshui/examples/web/"
+  tags: ["艺术实验", "飞行", "水墨"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "飞越水墨山水场景"
+
+- id: "c1-004"
+  collection: 1
+  title: "像素风动作 RPG"
+  url: "https://emberfall-hollow-playtest.openai.chatgpt.site"
+  tags: ["RPG", "动作", "像素"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "像素风动作角色扮演"
+
+- id: "c1-005"
+  collection: 1
+  title: "日式小村庄"
+  url: "https://koharu-village.pages.dev"
+  tags: ["探索", "日式", "氛围"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "日式小村庄场景体验"
+
+- id: "c1-006"
+  collection: 1
+  title: "6v6 枪战"
+  url: "https://foundry-shift.vraserx.chatgpt.site"
+  tags: ["射击", "多人", "3D"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "6v6 团队枪战"
+
+- id: "c1-007"
+  collection: 1
+  title: "哥特大教堂 RPG"
+  url: "https://vespers-requiem.tokengremlin.chatgpt.site"
+  tags: ["RPG", "哥特", "冒险"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "哥特大教堂背景角色扮演"
+
+- id: "c1-008"
+  collection: 1
+  title: "AI 写的 4KB 小动画"
+  url: "https://demobench.janekm.com"
+  tags: ["艺术实验", "动画", "AI"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "AI 生成的 4KB 小动画"
+
+- id: "c1-009"
+  collection: 1
+  title: "当一只橘猫"
+  url: "https://play.blcnyy.dev/whisker-bay"
+  tags: ["模拟", "动物", "休闲"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "扮演一只橘猫"
+
+- id: "c1-010"
+  collection: 1
+  title: "像素小狼冒险"
+  url: "https://moonpaws-northern-forest.alina3am.chatgpt.site"
+  tags: ["冒险", "像素", "动物"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "像素小狼的森林冒险"
+
+- id: "c1-011"
+  collection: 1
+  title: "找规律卡牌"
+  url: "https://set-game-bay.vercel.app"
+  tags: ["解谜", "卡牌", "休闲"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "寻找规律完成卡牌挑战"
+
+- id: "c1-012"
+  collection: 1
+  title: "能转的像素保时捷"
+  url: "https://github.com/danielwh2/sprite-stacking"
+  tags: ["像素", "3D", "展示"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "可旋转查看的像素保时捷"
+
+- id: "c1-013"
+  collection: 1
+  title: "废墟城市"
+  url: "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site"
+  tags: ["探索", "废墟", "氛围"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "探索废墟城市"
+
+- id: "c1-014"
+  collection: 1
+  title: "蜘蛛侠画风小镇"
+  url: "https://beyond-the-spiderverse.vercel.app"
+  tags: ["探索", "艺术实验", "小镇"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "蜘蛛侠画风的小镇体验"
+
+- id: "c1-015"
+  collection: 1
+  title: "扔球砸玻璃"
+  url: "https://play-glasswork-home.notf0208.chatgpt.site"
+  tags: ["休闲", "物理", "破坏"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "扔球砸碎玻璃"
+
+- id: "c1-016"
+  collection: 1
+  title: "和过去的自己一起解谜"
+  url: "https://futsalife24-bot.github.io/echo-play/"
+  tags: ["解谜", "时间", "实验"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "与过去的自己协作解谜"
+
+- id: "c1-017"
+  collection: 1
+  title: "风吹 4 万片树叶"
+  url: "https://github.com/lovisdotio/living-trees"
+  tags: ["艺术实验", "自然", "模拟"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "风吹动大量树叶的可视化体验"
+
+- id: "c1-018"
+  collection: 1
+  title: "飞蛾电台歌剧"
+  url: "https://moth-radio-night-band.fondagate65.chatgpt.site"
+  tags: ["艺术实验", "音乐", "氛围"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "飞蛾电台主题歌剧体验"
+
+- id: "c1-019"
+  collection: 1
+  title: "激光无人机打蜘蛛"
+  url: "https://railgun-drone-game.vercel.app"
+  tags: ["射击", "无人机", "休闲"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "操控激光无人机打蜘蛛"
+
+- id: "c1-020"
+  collection: 1
+  title: "当一只鸭子"
+  url: "https://ducksphere.com/game/duck-simulator"
+  tags: ["模拟", "动物", "休闲"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "扮演一只鸭子"
 
 - id: "c2-001"
   collection: 2
@@ -15,3 +186,174 @@
   status: "可玩"
   added: "2026-12-13"
   note: "驾驶小潜艇探索外星海底"
+
+- id: "c2-002"
+  collection: 2
+  title: "山谷里骑自行车"
+  url: "https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site"
+  tags: ["竞速", "体育", "3D"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "在山谷中骑行"
+
+- id: "c2-003"
+  collection: 2
+  title: "逛一座光影泳池"
+  url: "https://afterlight-piscine-des-ormes.openai.chatgpt.site"
+  tags: ["探索", "艺术实验", "氛围"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "光影泳池氛围漫游"
+
+- id: "c2-004"
+  collection: 2
+  title: "80 年代街机风打牌"
+  url: "https://truco-argentino-pampa-arcade.firt.chatgpt.site"
+  tags: ["卡牌", "街机", "复古"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "80 年代街机风卡牌游戏"
+
+- id: "c2-005"
+  collection: 2
+  title: "开巴黎地铁"
+  url: "https://metro-paris-simulator.openai.chatgpt.site"
+  tags: ["模拟", "驾驶", "城市"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "模拟驾驶巴黎地铁"
+
+- id: "c2-006"
+  collection: 2
+  title: "布宜诺斯艾利斯枪战"
+  url: "https://sudestada.firt.chatgpt.site"
+  tags: ["射击", "城市", "动作"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "布宜诺斯艾利斯背景枪战"
+
+- id: "c2-007"
+  collection: 2
+  title: "开着会走路的房子"
+  url: "https://patch.gg/blendi/the-wandering-house"
+  tags: ["探索", "模拟", "奇想"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "驾驶会走路的房子"
+
+- id: "c2-008"
+  collection: 2
+  title: "山地速降自行车"
+  url: "https://bike.daracloud.uk"
+  tags: ["竞速", "体育", "山地"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "山地自行车速降"
+
+- id: "c2-009"
+  collection: 2
+  title: "在键盘上跑酷"
+  url: "https://kevintngo.github.io/keyboard-skies/"
+  tags: ["跑酷", "实验", "休闲"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "在键盘按键上跑酷"
+
+- id: "c2-010"
+  collection: 2
+  title: "小机器人飞越光圈"
+  url: "https://astraboy-sky-circuit.vercel.app"
+  tags: ["飞行", "竞速", "科幻"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "小机器人穿越光圈"
+
+- id: "c2-011"
+  collection: 2
+  title: "梵高画里开车"
+  url: "https://sepehr071.github.io/sunflower-drive"
+  tags: ["驾驶", "艺术实验", "氛围"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "在梵高画风中驾驶"
+
+- id: "c2-012"
+  collection: 2
+  title: "养一缸鱼"
+  url: "https://stillwater-aquarium.vercel.app"
+  tags: ["模拟", "养成", "休闲"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "养一缸观赏鱼"
+
+- id: "c2-013"
+  collection: 2
+  title: "骑坐骑找遗失的钟声"
+  url: "https://ygg.lanshuagent.com"
+  tags: ["冒险", "探索", "奇幻"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "骑坐骑寻找遗失钟声"
+
+- id: "c2-014"
+  collection: 2
+  title: "后室恐怖"
+  url: "https://kevintngo.github.io/stay-tuned/"
+  tags: ["恐怖", "后室", "氛围"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "后室主题恐怖体验"
+
+- id: "c2-015"
+  collection: 2
+  title: "跟着一滴水穿越时空"
+  url: "https://spawn.co/@robot/wake-up"
+  tags: ["艺术实验", "穿越", "氛围"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "跟随一滴水穿越时空"
+
+- id: "c2-016"
+  collection: 2
+  title: "海边便利店"
+  url: "https://bubbbly.com/games/konbini.html"
+  tags: ["模拟", "休闲", "海边"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "海边便利店体验"
+
+- id: "c2-017"
+  collection: 2
+  title: "海盗船海战"
+  url: "https://blacktide.ododo1981.chatgpt.site"
+  tags: ["海战", "动作", "海盗"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "海盗船海上战斗"
+
+- id: "c2-018"
+  collection: 2
+  title: "会自己演化的小镇"
+  url: "https://admirable-profiterole-8df2f4.netlify.app"
+  tags: ["模拟", "观察", "演化"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "观察小镇自行演化"
+
+- id: "c2-019"
+  collection: 2
+  title: "端着载具当枪打"
+  url: "https://aigame.news/zh/games/pocket-fleet"
+  tags: ["射击", "载具", "休闲"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "把载具当武器使用"
+
+- id: "c2-020"
+  collection: 2
+  title: "开老菲亚特跑山路"
+  url: "https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/"
+  tags: ["驾驶", "山路", "休闲"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "驾驶老菲亚特跑山路"
