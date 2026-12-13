@@ -1,4 +1,6 @@
 # awesome-gpt-6.3-astra-games
+<img width="1672" height="941" alt="GPT-6 3 Astra 游戏合集" src="https://github.com/user-attachments/assets/c5aee748-39bb-4f48-8df0-3b2763566007" />
+
 
 ## 【GPT-6.3 Astra 游戏合集】
 
