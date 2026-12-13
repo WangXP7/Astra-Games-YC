@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 其他问题
+    url: https://github.com/momozi1996/awesome-gpt-6.3-astra-games/discussions
+    about: 非收录类问题、链接失效反馈以外的讨论
