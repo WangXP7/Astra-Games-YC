@@ -1,0 +1,17 @@
+- id: "c1-001"
+  collection: 1
+  title: "火箭筒拆城市"
+  url: "https://spawn.co/@mattshumer/aftershock"
+  tags: ["射击", "破坏", "3D"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "火箭筒破坏城市"
+
+- id: "c2-001"
+  collection: 2
+  title: "开小潜艇探外星海底"
+  url: "https://games.tslop.org/slopwater/"
+  tags: ["探索", "模拟", "科幻"]
+  status: "可玩"
+  added: "2026-12-13"
+  note: "驾驶小潜艇探索外星海底"
