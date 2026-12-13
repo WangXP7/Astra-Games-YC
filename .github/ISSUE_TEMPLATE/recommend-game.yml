@@ -1,0 +1,76 @@
+name: "🎮 推荐新游戏"
+description: "推荐一个可直接在浏览器体验的 AI / 实验性 / 独立小游戏"
+labels: ["new-game"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢推荐！请确认该游戏**可直接在浏览器打开游玩**，且无强制下载、无恶意跳转、无不明登录要求。
+  - type: input
+    id: title
+    attributes:
+      label: "游戏名称"
+      description: "简短、可读的中文名称"
+      placeholder: "例：开小潜艇探外星海底"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: "游戏网址"
+      description: "可直接打开游玩的完整 URL"
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: textarea
+    id: intro
+    attributes:
+      label: "一句话简介"
+      description: "用一两句话说明玩法或亮点"
+      placeholder: "例：驾驶小潜艇探索外星海底，自由漫游收集生物图鉴"
+    validations:
+      required: true
+  - type: dropdown
+    id: tags
+    attributes:
+      label: "标签（可多选主要类型）"
+      multiple: true
+      options:
+        - "射击"
+        - "模拟"
+        - "探索"
+        - "RPG"
+        - "解谜"
+        - "恐怖"
+        - "竞速"
+        - "艺术实验"
+        - "像素"
+        - "3D"
+        - "休闲"
+        - "动作"
+        - "驾驶"
+        - "多人"
+        - "卡牌"
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: "体验状态"
+      options:
+        - "✅ 可玩"
+        - "⏳ 加载较慢 / 需等待"
+        - "⚠️ 部分设备异常"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "收录确认"
+      options:
+        - label: "该游戏可直接在浏览器打开游玩，无需下载"
+          required: true
+        - label: "无强制下载、无恶意跳转、无不明登录要求"
+          required: true
+        - label: "我已实际体验过该游戏"
+          required: true
