@@ -8,8 +8,7 @@
 [![Games](https://img.shields.io/badge/游戏-56-green)]()
 [![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--13-blue)]()
 
-
-<img width="1672" height="941" alt="GPT-6 3 Astra 游戏合集" src="https://github.com/user-attachments/assets/c5aee748-39bb-4f48-8df0-3b2763566007" />
+<img width="1672" height="941" alt="GPT-6 3 Astra游戏合集霓虹总览" src="https://github.com/user-attachments/assets/d6c32f4a-8fe7-4dff-86c7-dd97893d1d45" />
 
 ---
 
@@ -28,7 +27,12 @@
 ---
 
 ## 最近更新
-
+本次更新的数据：
+- 56 款可玩游戏
+- 3 大合集：20 + 20 + 16
+- 11 种标签：射击、模拟、探索、RPG、解谜、恐怖、竞速、艺术实验、像素、3D、休闲
+- 浏览器即开即玩、社区整理、Issue 推荐、游戏实机截图
+  
 | 添加日期 | 名称 | 合集 | 标签 |
 |---|---|---|---|
 | 2026-12-13 | Jozi Rush（南非出租车大战） | 合集三 | 驾驶 / 模拟 / 竞速 |
