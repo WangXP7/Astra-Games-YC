@@ -1,15 +1,14 @@
 # awesome-gpt-6.3-astra-games
-<img width="1672" height="941" alt="GPT-6 3 Astra 游戏合集" src="https://github.com/user-attachments/assets/c5aee748-39bb-4f48-8df0-3b2763566007" />
-
-
 ## 【GPT-6.3 Astra 游戏合集】
-
-
 > 持续收集最新、可直接在浏览器体验的 AI / 实验性 / 独立小游戏。  
 > 本仓库为社区整理，非官方项目。仅收集链接与简介，不镜像游戏内容。
 
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Games](https://img.shields.io/badge/Games-40-blue)]()
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--13-blue)]()
+
+
+<img width="1672" height="941" alt="GPT-6 3 Astra 游戏合集" src="https://github.com/user-attachments/assets/c5aee748-39bb-4f48-8df0-3b2763566007" />
 
 ---
 
