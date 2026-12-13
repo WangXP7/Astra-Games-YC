@@ -1,11 +1,11 @@
 # awesome-gpt-6.3-astra-games
-## 【GPT-6.3 Astra 游戏合集，🎯 53 款 ✅】
+## 【GPT-6.3 Astra 游戏合集，🎯 56 款 ✅】
 > 持续收集最新、可直接在浏览器体验的 AI / 实验性 / 独立小游戏，全部由 GPT-6.3 Astra 或同级模型参与制作。
 > 本仓库为社区整理，非官方项目。仅收集链接与简介，不镜像游戏内容。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Games](https://img.shields.io/badge/游戏-53-green)]()
+[![Games](https://img.shields.io/badge/游戏-56-green)]()
 [![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--13-blue)]()
 
 
@@ -198,7 +198,7 @@ https://demobench.janekm.com
 
 一小时 one-shot 的开放世界猫咪模拟器，橘猫 Miso 在 Santa Barbara 港湾遛弯，连宣传视频都是模型录的。
 
-🏷️ 模拟 / 动物 / 休闲｜ 状态：✅ 可玩｜ 作者：BLCNYY ｜ [原帖/核验](https://x.com/BLCNYY/status/2131511491702518091)
+🏷️ 模拟 / 动物 / 休闲｜ 状态：✅ 可玩｜ 作者：Ömer Balkan (BLCNYY) ｜ [原帖/核验](https://x.com/BLCNYY/status/2131511491702518091)
 
 ![Whisker Bay（当一只橘猫） 实机截图](assets/screenshots/c1-009.jpg)
 
@@ -450,9 +450,9 @@ https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site
 
 ### 3. [Afterlight: Piscine des Ormes（逛一座光影泳池）](https://afterlight-piscine-des-ormes.openai.chatgpt.site)
 
-光影泳池氛围漫游。
+废弃市政泳池的黄金时刻漫游，3 小时 persistent 任务完成。
 
-🏷️ 探索 / 艺术实验 / 氛围｜ 状态：✅ 可玩
+🏷️ 探索 / 艺术实验 / 氛围｜ 状态：✅ 可玩｜ 作者：Thomas Ricouard
 
 ![Afterlight: Piscine des Ormes（逛一座光影泳池） 实机截图](assets/screenshots/c2-003.jpg)
 
@@ -1002,6 +1002,60 @@ https://aigameshare.com/games/tidal-coil-dragon-snake-game?play=1&mode=fullscree
 
 ```text
 https://aigameshare.com/games/honeydrop-idle-pachinko?play=1&mode=fullscreen
+```
+
+</details>
+
+---
+
+### 14. [Formula Racer（拉斯维加斯街道赛）](https://formula.mindblown.ai)
+
+拉斯维加斯夜赛街道 circuit 八人竞速：可打 bot 也可真人同场，Astra 6.3 persistent 模式跑了约 8 小时、18.2 亿 token。
+
+🏷️ 竞速 / 3D / 多人｜ 状态：✅ 可玩｜ 作者：Mindblown ｜ [原帖/核验](https://neongamewall.com/game/formula-racer)
+
+![Formula Racer（拉斯维加斯街道赛） 实机截图](assets/screenshots/c3-014.jpg)
+
+<details><summary>复制原网址</summary>
+
+```text
+https://formula.mindblown.ai
+```
+
+</details>
+
+---
+
+### 15. [Corvin '56（布达佩斯街垒防守）](https://1956.litbase.hu)
+
+第一人称据守布达佩斯 Corvin 电影院街垒，抵御一波波进攻；一个提示词约一小时生成（Codex persistent 模式）。
+
+🏷️ 射击 / 历史 / 3D｜ 状态：✅ 可玩｜ 作者：Arthur ｜ [原帖/核验](https://neongamewall.com/game/corvin-56)
+
+![Corvin '56（布达佩斯街垒防守） 实机截图](assets/screenshots/c3-015.jpg)
+
+<details><summary>复制原网址</summary>
+
+```text
+https://1956.litbase.hu
+```
+
+</details>
+
+---
+
+### 16. [LAST LIGHT: MANHATTAN（曼哈顿日落丧尸）](https://play-last-light.kumodeckreview.chatgpt.site)
+
+约 20 分钟生成：Rust 实现，城市与角色建模/绑定/动画全由模型自己完成，日落曼哈顿大街清理 12 只丧尸。
+
+🏷️ 射击 / 丧尸 / 3D｜ 状态：✅ 可玩｜ 作者：ノトフ ｜ [原帖/核验](https://neongamewall.com/game/last-light-manhattan)
+
+![LAST LIGHT: MANHATTAN（曼哈顿日落丧尸） 实机截图](assets/screenshots/c3-016.jpg)
+
+<details><summary>复制原网址</summary>
+
+```text
+https://play-last-light.kumodeckreview.chatgpt.site
 ```
 
 </details>
