@@ -105,7 +105,7 @@
   status: 可玩
   added: '2026-12-13'
   note: 一小时 one-shot 的开放世界猫咪模拟器，橘猫 Miso 在 Santa Barbara 港湾遛弯，连宣传视频都是模型录的
-  author: BLCNYY
+  author: Ömer Balkan (BLCNYY)
   source: https://x.com/BLCNYY/status/2131511491702518091
 - id: c1-010
   collection: 1
@@ -266,7 +266,8 @@
   - 氛围
   status: 可玩
   added: '2026-12-13'
-  note: 光影泳池氛围漫游
+  note: 废弃市政泳池的黄金时刻漫游，3 小时 persistent 任务完成
+  author: Thomas Ricouard
 - id: c2-004
   collection: 2
   title: 80 年代街机风打牌
@@ -609,3 +610,42 @@
   status: 可玩
   added: '2026-12-13'
   note: 蜜蜂主题的放置弹珠游戏
+- id: c3-014
+  collection: 3
+  title: Formula Racer（拉斯维加斯街道赛）
+  url: https://formula.mindblown.ai
+  tags:
+  - 竞速
+  - 3D
+  - 多人
+  status: 可玩
+  added: '2026-12-13'
+  note: 拉斯维加斯夜赛街道 circuit 八人竞速：可打 bot 也可真人同场，Astra 6.3 persistent 模式跑了约 8 小时、18.2 亿 token
+  author: Mindblown
+  source: https://neongamewall.com/game/formula-racer
+- id: c3-015
+  collection: 3
+  title: Corvin '56（布达佩斯街垒防守）
+  url: https://1956.litbase.hu
+  tags:
+  - 射击
+  - 历史
+  - 3D
+  status: 可玩
+  added: '2026-12-13'
+  note: 第一人称据守布达佩斯 Corvin 电影院街垒，抵御一波波进攻；一个提示词约一小时生成（Codex persistent 模式）
+  author: Arthur
+  source: https://neongamewall.com/game/corvin-56
+- id: c3-016
+  collection: 3
+  title: 'LAST LIGHT: MANHATTAN（曼哈顿日落丧尸）'
+  url: https://play-last-light.kumodeckreview.chatgpt.site
+  tags:
+  - 射击
+  - 丧尸
+  - 3D
+  status: 可玩
+  added: '2026-12-13'
+  note: 约 20 分钟生成：Rust 实现，城市与角色建模/绑定/动画全由模型自己完成，日落曼哈顿大街清理 12 只丧尸
+  author: ノトフ
+  source: https://neongamewall.com/game/last-light-manhattan
