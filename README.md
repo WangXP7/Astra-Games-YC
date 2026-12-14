@@ -9,7 +9,7 @@
 [![Games](https://img.shields.io/badge/游戏-154-green)]()
 [![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--14-blue)]()
 
-<img width="1672" height="941" alt="GPT-6 3 Astra游戏合集霓虹总览" src="https://github.com/user-attachments/assets/d6c32f4a-8fe7-4dff-86c7-dd97893d1d45" />
+<img width="1672" height="941" alt="GPT-6 3 Astra 游戏合集信息图" src="https://github.com/user-attachments/assets/6b78d973-8cfb-4475-bc78-3120ce769cf2" />
 
 ---
 
