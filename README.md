@@ -57,20 +57,13 @@
 ---
 ## 公开提示词精选
 
-> 共 58 个可复制指令单元，来自 24 个原帖：40 个 X 文本单元，以及 1 份 13 页公开 PDF 中的 18 个指令块。一个来源可含多轮指令，所以这不是 58 款游戏。以下节选 p1-027 ~ p1-038 共 12 条，完整原文、元信息与可复制指令块见提示词文件。
+> 共 58 个可复制指令单元，来自 24 个原帖：40 个 X 文本单元，以及 1 份 13 页公开 PDF 中的 18 个指令块。一个来源可含多轮指令，所以这不是 58 款游戏。以下节选 5 条，完整原文、元信息与可复制指令块见提示词文件。
 
 | id | 主题 / 轮次 | 提示词节选 | 语言 | 原文完整性 | 完整原文 |
 |---|---|---|---|---|---|
 | p1-027 | 三体 · 水滴与大爆炸 | <code>「请帮我做一个浏览器里可直接运行的 3D 互动场景「三体·水滴与大爆炸」（致敬三体风格，通过程序化 3D 建模与材质光效实现精致观感，同时保证流畅帧率），串联以下三段完整体验： 开场演出（水滴撞向地球）：深空中悬浮一颗带大气层辉光的地球…</code> | zh | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-027) |
 | p1-028 | 非洲村落 · 双章节龙骑士冒险 | <code>Create a playable 3D third-person action-adventure game with the following specifications. **CONCEPT**\ A two-chapter…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-028) |
-| p1-029 | Pocket Atlas · 自由发挥 | <code>make me a browser game i will go viral on X for</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-029) |
-| p1-030 | Shibuya Afterglow · 持续模式需求条款 | <code>・Codexの設定でPersistentモードをオンにする（最大24時間、試しては直すを続けるモード） ・「6時間かけて、できる限り良い物に」と時間を書く ・「動いた」で止めさせない。自分で遊んでスクショを撮り、厳しく批評して直す、と書…</code> | ja | 作者节选 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-030) |
-| p1-031 | 游戏炼金术师 · 建模、绑定与自检 | <code>finish my game alchemist in blender from my tripo model. work in python, one blender at a time, save every stage, neve…</code> | en | 作者缩写版 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-031) |
-| p1-032 | GTA角色 · 多角度检查 | <code>inspect the whole body from different angles, zoom into each part and list anything odd</code> | en | 公开追加指令 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-032) |
-| p1-033 | 潜艇游戏 · 添加虎鲸与鲨鱼 | <code>Can you add more marine life? I want to see some orcas and some great white sharks.</code> | en | 转载节选 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-033) |
 | p1-034 | C++ · 雨夜赛博朋克步行 | <code>C++で、雨の降るサイバーパンクな街を、ただ歩くだけが見たい！！</code> | ja | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-034) |
-| p1-035 | Skybound · 展示模型创造力 | <code>You're the most capable model in the world, Build something that shows off just how capable and creative you are I'll…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-035) |
-| p1-036 | 冰淇淋练习 · 两项要求 | <code>ソフトクリームを巻く練習ができるアプリ作って 巻き方で失敗したり、上手くできたり、コーンを下げる上下の動きとレバーをいつ止めるかも入れて</code> | ja | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-036) |
 | p1-037 | 凡人修仙传 · 虚天鼎战斗 | <code>请你使用 Three JS 帮我做一个《凡人修仙传》的游戏。我不要求你的速度，只要你能帮我完美的复现《凡人修仙传》动画的细微性、操作性、特效性就够了。可以先以一个场景举例，就是韩立虚天鼎的大战</code> | zh | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-037) |
 | p1-038 | 哥特樱花 · 游戏UI与HUD套件 | <code># GPT-6.3 Astra 依頼書：ゲームUI・HUD一式 ## 目的 シューティングゲームのステージ用のゲームUI一式（HP/MPゲージ、スキルスロット、ミニマップ枠、ダイアログ、ポーズメニュー、ボタン状態）をデザインし、動く見本…</code> | ja | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-038) |
 
