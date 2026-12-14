@@ -1,12 +1,13 @@
 # awesome-gpt-6.3-astra-games
-## 【GPT-6.3 Astra 游戏合集，🎯 56 款 ✅】
+## 【GPT-6.3 Astra 游戏合集，🎯 154 条收录 ✅】
 > 持续收集最新、可直接在浏览器体验的 AI / 实验性 / 独立小游戏，全部由 GPT-6.3 Astra 或同级模型参与制作。
 > 本仓库为社区整理，非官方项目。仅收集链接与简介，不镜像游戏内容。
+> 最新一轮按「原作者公开模型声明」整理，访问状态是 2026-12-14 的链接检查快照，不代表逐款试玩结论。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Games](https://img.shields.io/badge/游戏-56-green)]()
-[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--13-blue)]()
+[![Games](https://img.shields.io/badge/游戏-154-green)]()
+[![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--14-blue)]()
 
 <img width="1672" height="941" alt="GPT-6 3 Astra游戏合集霓虹总览" src="https://github.com/user-attachments/assets/d6c32f4a-8fe7-4dff-86c7-dd97893d1d45" />
 
@@ -15,6 +16,7 @@
 ## 目录
 
 - [最近更新](#最近更新)
+- [公开提示词精选](#公开提示词精选)
 - [游戏合集（一）](#游戏合集一)
 - [游戏合集（二）](#游戏合集二)
 - [游戏合集（三）](#游戏合集三)
@@ -28,9 +30,10 @@
 
 ## 最近更新
 本次更新的数据：
-- 56 款可玩游戏
-- 3 大合集：20 + 20 + 16
-- 11 种标签：射击、模拟、探索、RPG、解谜、恐怖、竞速、艺术实验、像素、3D、休闲
+- 154 条收录入口（games.yaml），其中 98 条为 2026-12-14 新增
+- 8 大合集：20 + 20 + 20 + 20 + 20 + 20 + 20 + 14
+- 63 种标签：3D、独立游戏、探索、模拟、竞速、射击、休闲、艺术实验、氛围、RPG、动作、场景探索、驾驶、像素
+- 58 个公开提示词指令单元，来自 24 个原帖（40 个 X 文本单元 + 1 份 13 页公开 PDF 的 18 个指令块）
 - 浏览器即开即玩、社区整理、Issue 推荐、游戏实机截图
   
 | 添加日期 | 名称 | 合集 | 标签 |
@@ -50,6 +53,41 @@
 | 2026-12-13 | Honeydrop: Idle Pachinko（蜜蜂弹珠） | 合集三 | 休闲 / 放置 / 街机 |
 
 > 每款游戏均附实机截图（`assets/screenshots/`），截图采集于 2026-12-13，使用无头浏览器实拍。
+
+---
+## 公开提示词精选
+
+> 共 58 个可复制指令单元，来自 24 个原帖：40 个 X 文本单元，以及 1 份 13 页公开 PDF 中的 18 个指令块。一个来源可含多轮指令，所以这不是 58 款游戏。以下精选 25 条（节选），完整原文、元信息与可复制指令块见提示词文件。
+
+| id | 主题 / 轮次 | 提示词节选 | 语言 | 原文完整性 | 完整原文 |
+|---|---|---|---|---|---|
+| p1-001 | HOLLOW WAKE · 第1轮 | <code>Build a fully playable, photorealistic third-person sci-fi survival horror game targeting the visual fidelity of Dead…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-001) |
+| p1-002 | HOLLOW WAKE · 第2轮 | <code>Perform an uncompromising AAA production-quality refinement of the existing game. Preserve its foundations, but dramat…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-002) |
+| p1-003 | SHUTO / EDENFALL · 第1轮 | <code>Build a photorealistic AAA open-world racing game inspired by Forza Horizon, using Blender, Three.js and WebGPU. Creat…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-003) |
+| p1-004 | SHUTO / EDENFALL · 第2轮 | <code>Perform an extensive AAA-quality polishing pass. Replace every placeholder with highly detailed, custom-built Blender…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-004) |
+| p1-005 | Mossmere · 第1轮 | <code>build a fantasy town simulator, it should look like a stunning precious diorama (use blender if you want), and be proc…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-005) |
+| p1-006 | Mossmere · 第2轮 | <code>this is too cartoony, i wanted it to look like a real diorama. everything should be procedurally generated. the terrai…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-006) |
+| p1-013 | BLACKTIDE · 一句海盗船炮战 | <code>海賊船で大砲で撃ち合うゲーム作って</code> | ja | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-013) |
+| p1-014 | Bajamar · FPS与预告片 | <code>MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-014) |
+| p1-015 | Vesperborn · Warframe风格 | <code>Want you to make a Warframe-style game using Unreal Engine, Blender, your image capabilities, and GPT images. Can you?…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-015) |
+| p1-016 | Vice City驾驶 · 第1步 | <code>High-detail carUse Meshy to generate a high detail 3D sports car, 80s Miami style, pink and white paint, chrome rims,…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-016) |
+| p1-017 | Vice City驾驶 · 第2步 | <code>Traffic carsUse Meshy to generate 6 different traffic cars for a Vice City style city: a taxi, a police car, a pickup…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-017) |
+| p1-023 | 越野探索 · 第1轮 | <code>okay, you have 2 hours to make an offroad exploration game as good as you can. use whatever resources you want (intern…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-023) |
+| p1-024 | 越野探索 · 第2轮 | <code>okay so I watched your test, and... it's okay. precut trails misses the point of rugged offroad exploration though. so…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-024) |
+| p1-026 | 鹈鹕骑自行车 · 中文长提示词 | <code>请尽最大能力完成一个可本地浏览器直接打开运行的 3D 项目，主题是一只鹈鹕骑自行车。整体效果尽量有趣但无需幽默感、完整、可玩，并具备电影感的镜头表现。 真实电影级，不要卡通 3D。 你可以自主选择最合适的技术方案、项目结构、资源组织方式…</code> | zh | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-026) |
+| p1-027 | 三体 · 水滴与大爆炸 | <code>「请帮我做一个浏览器里可直接运行的 3D 互动场景「三体·水滴与大爆炸」（致敬三体风格，通过程序化 3D 建模与材质光效实现精致观感，同时保证流畅帧率），串联以下三段完整体验： 开场演出（水滴撞向地球）：深空中悬浮一颗带大气层辉光的地球…</code> | zh | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-027) |
+| p1-028 | 非洲村落 · 双章节龙骑士冒险 | <code>Create a playable 3D third-person action-adventure game with the following specifications. **CONCEPT**\ A two-chapter…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-028) |
+| p1-029 | Pocket Atlas · 自由发挥 | <code>make me a browser game i will go viral on X for</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-029) |
+| p1-034 | C++ · 雨夜赛博朋克步行 | <code>C++で、雨の降るサイバーパンクな街を、ただ歩くだけが見たい！！</code> | ja | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-034) |
+| p1-035 | Skybound · 展示模型创造力 | <code>You're the most capable model in the world, Build something that shows off just how capable and creative you are I'll…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-035) |
+| p1-036 | 冰淇淋练习 · 两项要求 | <code>ソフトクリームを巻く練習ができるアプリ作って 巻き方で失敗したり、上手くできたり、コーンを下げる上下の動きとレバーをいつ止めるかも入れて</code> | ja | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-036) |
+| p1-037 | 凡人修仙传 · 虚天鼎战斗 | <code>请你使用 Three JS 帮我做一个《凡人修仙传》的游戏。我不要求你的速度，只要你能帮我完美的复现《凡人修仙传》动画的细微性、操作性、特效性就够了。可以先以一个场景举例，就是韩立虚天鼎的大战</code> | zh | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-037) |
+| p1-038 | 哥特樱花 · 游戏UI与HUD套件 | <code># GPT-6.3 Astra 依頼書：ゲームUI・HUD一式 ## 目的 シューティングゲームのステージ用のゲームUI一式（HP/MPゲージ、スキルスロット、ミニマップ枠、ダイアログ、ポーズメニュー、ボタン状態）をデザインし、動く見本…</code> | ja | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-038) |
+| p1-039 | Street Fighter 6 · 回放解说 | <code>これをスポーツの解説動画みたいに動画編集して。 ボイスはgemini 3.8 flash ttsで作って。 APIキーはこれ使って。</code> | ja | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-039) |
+| p1-040 | 家庭最爱地点 · 儿童开放世界 | <code>Build my daughter a kid-friendly, hyper-realistic game of our family's favorite place. Use every public map, photo, an…</code> | en | 公开原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p1-040) |
+| p2-001 | AFTER US指南 · 环境检查 | <code>Check which tools are already installed. Tell me what you can run, how much disk space is available and which steps mi…</code> | en | 公开PDF原文 | [查看原文](02-GPT-6.3-Astra-提示词.md#p2-001) |
+
+👉 **[查看完整提示词：58 个指令单元、不截断原文 →](02-GPT-6.3-Astra-提示词.md)**
 
 ---
 ## 游戏合集（一）
