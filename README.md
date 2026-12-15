@@ -1,4 +1,7 @@
 # awesome-gpt-6.3-astra-games
+
+[![中文](https://img.shields.io/badge/ZH-中文-blue)](README.md) [![English](https://img.shields.io/badge/EN-English-lightgrey)](README-EN.md) [![日本語](https://img.shields.io/badge/JP-日本語-lightgrey)](README-JP.md) [![한국어](https://img.shields.io/badge/KR-한국어-lightgrey)](README-KR.md)
+
 ## 【GPT-6.3 Astra 游戏合集，🎯 154 条收录 ✅】
 > 持续收集最新、可直接在浏览器体验的 AI / 实验性 / 独立小游戏，全部由 GPT-6.3 Astra 或同级模型参与制作。
 > 本仓库为社区整理，非官方项目。仅收集链接与简介，不镜像游戏内容。
