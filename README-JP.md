@@ -42,14 +42,14 @@
 
 [![NEW](https://img.shields.io/badge/NEW-2026--12--15-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-61%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-95%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-11-informational)]()
 
+### 📢 Release Note · 2026-12-16
+
+- 🌐 12月16日、オンラインサイト公開：<https://momozi1996.github.io/ai-games/>
+
 ### 📢 Release Note · 2026-12-15（北京時間 / UTC 増分）
 
 - 🆕 **確認新規 61 入口**：ゲーム / 遊べるプロトタイプ 46 件 ＋ 関連シーン・デモ・ストア・ダウンロード・コレクション入口 15 件。累計 188 入口（ゲーム / プロトタイプ累計 160 件）
 - 🔥 **公開指示ユニット 37 個追加**：ゲーム制作 / シーン / 関連記事のテキスト 24 個 ＋ HIGH TIDE のゲーム風アニメ 13 個。累計 95 ユニット（58 + 37）。95 ゲームではありません
-- ♻️ 既存作品の更新 2 件（Afterlight · La Nocturne 新エリア、Swingverse · マンハッタン 1:1 新マップ）は同一ゲームとして扱い新作に数えません。検証待ち候補 2 件（Solaris Pinball、Q版終末オンラインゲーム）は検証記録に隔離
-- 🔎 X 検索 29 組み合わせ ＋ 元ポストのコメントスレッド 3 件、当日検索ポスト 476 件、65 入口を HTTP 確認。一部クエリはスクロール上限に達しており、全量網羅を保証しません
-- 🕒 検索ウィンドウ：北京時間 12-15 00:00 から（UTC 12-14 16:00 から）。最後の全体 X 検索は 12-15 15:59（UTC 07:59）、本ラウンド書き込みは 12-15 16:28（UTC 08:28）
-- 📄 増分の全文は [01 ゲームリンク](01-GPT-6.3-Astra-游戏链接.md#update-2026-12-15) と [02 プロンプト](02-GPT-6.3-Astra-提示词.md#update-2026-12-15) の「2026-12-15 増分更新」章
 
 今回の更新データ：
 - `games.yaml` に 215 件（うち 61 件は 2026-12-15 追加）

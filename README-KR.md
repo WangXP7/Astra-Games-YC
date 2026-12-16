@@ -42,14 +42,14 @@
 
 [![NEW](https://img.shields.io/badge/NEW-2026--12--15-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-61%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-95%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-11-informational)]()
 
+### 📢 Release Note · 2026-12-16
+
+- 🌐 12월 16일 온라인 웹사이트 오픈: <https://momozi1996.github.io/ai-games/>
+
 ### 📢 Release Note · 2026-12-15 (베이징 시간 / UTC 증분)
 
 - 🆕 **신규 확인 항목 61개**: 게임 / 플레이 가능 프로토타입 46개 + 관련 장면·데모·스토어·다운로드·컬렉션 진입점 15개. 누적 188개 항목(게임 / 프로토타입 누적 160개)
 - 🔥 **공개 지시 유닛 37개 추가**: 게임 제작 / 장면 / 관련 글 텍스트 24개 + HIGH TIDE 게임풍 애니메이션 13개. 누적 95유닛(58 + 37)이며 95개 게임은 아닙니다
-- ♻️ 기존 작품 업데이트 2건(Afterlight · La Nocturne 신규 구역, Swingverse · 맨해튼 1:1 신규 맵)은 같은 게임으로 처리해 신작으로 세지 않으며, 검증 대기 후보 2건(Solaris Pinball, Q판 종말 온라인 게임)은 검증 기록에 분리했습니다
-- 🔎 X 검색 조합 29개 + 원문 댓글 스레드 3개, 당일 검색 게시물 476건, 65개 항목 HTTP 확인. 일부 쿼리는 스크롤 상한에 도달해 전체 범위를 보장하지 않습니다
-- 🕒 검색 구간: 베이징 시간 12-15 00:00부터(UTC 12-14 16:00부터). 마지막 전체 X 검색 12-15 15:59(UTC 07:59), 본 라운드 기록 12-15 16:28(UTC 08:28)
-- 📄 전체 증분은 [01 게임 링크](01-GPT-6.3-Astra-游戏链接.md#update-2026-12-15) 와 [02 프롬프트](02-GPT-6.3-Astra-提示词.md#update-2026-12-15) 의 「2026-12-15 증분 업데이트」 섹션
 
 이번 업데이트 데이터:
 - `games.yaml` 215건 수록, 이 중 61건은 2026-12-15 추가

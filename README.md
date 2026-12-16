@@ -40,14 +40,14 @@
 
 [![NEW](https://img.shields.io/badge/NEW-2026--12--15-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-61%E4%B8%AA%E6%96%B0%E5%85%A5%E5%8F%A3-orange)]() [![PROMPTS](https://img.shields.io/badge/%E6%8F%90%E7%A4%BA%E8%AF%8D-95%E5%8D%95%E5%85%83-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/%E5%90%88%E9%9B%86-11-informational)]()
 
+### 📢 Release Note · 2026-12-16
+
+- 🌐 12 月 16 日在线网站上线：<https://momozi1996.github.io/ai-games/>
+
 ### 📢 Release Note · 2026-12-15（北京时间 / UTC 增量）
 
 - 🆕 **新增 61 个确认入口**：46 个游戏 / 可玩原型 + 15 个相关场景、演示、商店、下载与合集入口；累计 188 个确认入口（游戏 / 原型累计 160）
 - 🔥 **新增 37 个公开指令单元**：24 个游戏制作 / 场景及相关文章文本单元 + 13 个 HIGH TIDE 游戏风格动画单元；累计 95 单元（58 + 37），不是 95 款游戏
-- ♻️ 2 项旧作更新（Afterlight · La Nocturne 新区域、Swingverse · 曼哈顿 1:1 新地图）按同一游戏处理，不另计新作；2 个待核验候选（Solaris Pinball、Q版末日网游）隔离在核验记录
-- 🔎 29 个 X 搜索组合 + 3 个原帖评论线程，476 条当日搜索帖子，HTTP 检查 65 个入口；部分查询达到滚动上限，不承诺全量覆盖
-- 🕒 检索窗口：北京时间 12-15 00:00 起（UTC 12-14 16:00 起）；最后一次全局 X 搜索 12-15 15:59（UTC 07:59），本轮写入 12-15 16:28（UTC 08:28）
-- 📄 完整增量见 [01 游戏链接](01-GPT-6.3-Astra-游戏链接.md#update-2026-12-15) 与 [02 提示词](02-GPT-6.3-Astra-提示词.md#update-2026-12-15) 的「2026-12-15 增量更新」章节
 
 本次更新的数据：
 - 215 条收录入口（games.yaml），其中 61 条为 2026-12-15 新增

@@ -42,14 +42,14 @@
 
 [![NEW](https://img.shields.io/badge/NEW-2026--12--15-brightgreen)]() [![HOT](https://img.shields.io/badge/HOT-61%20new%20entries-orange)]() [![PROMPTS](https://img.shields.io/badge/PROMPTS-95%20units-blueviolet)]() [![COLLECTIONS](https://img.shields.io/badge/COLLECTIONS-11-informational)]()
 
+### 📢 Release Note · 2026-12-16
+
+- 🌐 Online website launched on December 16: <https://momozi1996.github.io/ai-games/>
+
 ### 📢 Release Note · 2026-12-15 (Beijing Time / UTC increment)
 
 - 🆕 **61 new confirmed entries**: 46 games / playable prototypes + 15 related scenes, demos, store pages, downloads and collection portals; 188 confirmed entries in total (160 game prototypes)
 - 🔥 **37 new public instruction units**: 24 game-creation / scene / related-article text units + 13 HIGH TIDE game-style animation units; 95 units in total (58 + 37) — not 95 games
-- ♻️ 2 updates to existing works (Afterlight · La Nocturne zone, Swingverse · 1:1 Manhattan map) are treated as the same games, not new works; 2 pending-verification candidates (Solaris Pinball, Q-style Doomsday Online Game) are isolated in the verification log
-- 🔎 29 X search combinations + 3 original-post comment threads, 476 posts of the day, HTTP checks on 65 entries; some queries hit the scroll limit, full coverage is not claimed
-- 🕒 Window: from 12-15 00:00 Beijing (UTC 12-14 16:00); last global X search 12-15 15:59 (UTC 07:59), written 12-15 16:28 (UTC 08:28)
-- 📄 Full increment: the "2026-12-15 increment" sections in [01 Game Links](01-GPT-6.3-Astra-游戏链接.md#update-2026-12-15) and [02 Prompts](02-GPT-6.3-Astra-提示词.md#update-2026-12-15)
 
 Latest dataset:
 - 215 entries in `games.yaml`, 61 added on 2026-12-15
