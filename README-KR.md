@@ -19,6 +19,7 @@
 <a id="toc"></a>
 ## 목차
 
+- [온라인 웹사이트](#site)
 - [최근 업데이트](#recent)
 - [공개 프롬프트 발췌](#prompts)
 - [게임 컬렉션 (1)](#c1)
@@ -34,6 +35,13 @@
 - [새 게임 추천 방법](#contribute)
 - [면책 고지](#disclaimer)
 - [License](#license)
+
+---
+
+<a id="site"></a>
+## 온라인 웹사이트
+
+🌐 12월 16일 온라인 웹사이트 오픈: <https://momozi1996.github.io/ai-games/>
 
 ---
 

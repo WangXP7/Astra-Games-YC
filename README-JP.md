@@ -19,6 +19,7 @@
 <a id="toc"></a>
 ## 目次
 
+- [オンラインサイト](#site)
 - [最近の更新](#recent)
 - [公開プロンプト抜粋](#prompts)
 - [ゲームコレクション（一）](#c1)
@@ -34,6 +35,13 @@
 - [新作ゲームの推薦方法](#contribute)
 - [免責事項](#disclaimer)
 - [License](#license)
+
+---
+
+<a id="site"></a>
+## オンラインサイト
+
+🌐 12月16日、オンラインサイト公開：<https://momozi1996.github.io/ai-games/>
 
 ---
 

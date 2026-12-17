@@ -19,6 +19,7 @@
 <a id="toc"></a>
 ## Table of Contents
 
+- [Online Website](#site)
 - [Recent Updates](#recent)
 - [Featured Public Prompts](#prompts)
 - [Collection 1](#c1)
@@ -34,6 +35,13 @@
 - [How to Recommend](#contribute)
 - [Disclaimer](#disclaimer)
 - [License](#license)
+
+---
+
+<a id="site"></a>
+## Online Website
+
+🌐 Online website launched on December 16: <https://momozi1996.github.io/ai-games/>
 
 ---
 
