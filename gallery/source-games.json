@@ -10,7 +10,9 @@
     "sourceRepo": "https://github.com/danielwh2/ply2d",
     "revision": "d375859b6950fd9b33c91dbf69a991bbf1e4a784",
     "folder": "ply2d",
-    "shallow": false
+    "shallow": false,
+    "playPath": "play/ply2d/index.html",
+    "cover": "ply2d-retro-coupe.jpg"
   },
   "c1-016": {
     "sourceRepo": "https://github.com/futsalife24-bot/echo-play",
@@ -34,7 +36,8 @@
     "sourceRepo": "https://github.com/sepehr071/sunflower-drive",
     "revision": "b8deec2973cef173898fa7a70c870fe4a95ca5f7",
     "folder": "sunflower-drive",
-    "shallow": false
+    "shallow": false,
+    "playPath": "play/sunflower-drive/index.html"
   },
   "c2-014": {
     "sourceRepo": "https://github.com/kevintngo/stay-tuned",

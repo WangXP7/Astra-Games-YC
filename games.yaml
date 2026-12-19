@@ -140,7 +140,7 @@
   - 展示
   status: 可玩
   added: '2026-12-13'
-  note: sprite-stacking 像素堆叠 3D 展示，开源可玩
+  note: ply2d 像素堆叠 3D 展示。站内打开上游自带 Retro Coupe 跑车转台，可切换不同视图。
 - id: c1-013
   collection: 1
   title: 'BLACK RAIN: Requiem（丧尸围城射击）'

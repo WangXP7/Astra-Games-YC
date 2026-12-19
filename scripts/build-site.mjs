@@ -11,14 +11,16 @@ const [gamesYaml, promptMarkdown, screenshots, sourcesJson] = await Promise.all(
 
 const images = new Set(screenshots);
 const sources = JSON.parse(sourcesJson);
-for (const { playPath } of Object.values(sources)) {
+for (const { playPath, cover } of Object.values(sources)) {
+  if (cover && !images.has(cover)) throw new Error('Missing game cover: ' + cover);
   if (!playPath) continue;
   if (!/^play\/[\w/-]+\.html$/.test(playPath)) throw new Error('Invalid game path: ' + playPath);
   await access(new URL(playPath, root));
 }
 const games = parse(gamesYaml).map(({ id, title, url, tags, status, collection, added, note, author, source }) => ({
   id, title, url, tags, status, collection, added, note, author, source,
-  image: images.has(id + '.jpg') ? 'assets/screenshots/' + id + '.jpg' : null,
+  image: sources[id]?.cover ? 'assets/screenshots/' + sources[id].cover :
+    images.has(id + '.jpg') ? 'assets/screenshots/' + id + '.jpg' : null,
   playPath: sources[id]?.playPath,
   sourceRepo: sources[id]?.sourceRepo,
   revision: sources[id]?.revision,
