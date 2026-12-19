@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 370" width="240" height="370">
+<rect width="240" height="370" fill="#163844"/>
+<g fill="none" stroke="#e8c685" stroke-width="3"><rect x="10" y="10" width="220" height="350"/><rect x="16" y="16" width="208" height="338" rx="93"/><circle cx="120" cy="183" r="90" opacity=".42"/><path d="M40 294l44-44 23 19 26-31 64 56M66 301h111M105 327l18-11-6-7 17-15"/><circle cx="120" cy="77" r="18"/><path d="M77 77h13m60 0h13M120 35v13m0 58v13M89 46l9 9m45 45 9 9m-63 0 9-9m45-45 9-9"/></g>
+<text x="120" y="207" text-anchor="middle" fill="#ffebc2" font-family="Georgia,serif" font-size="60">MJC</text>
+</svg>

@@ -1,17 +1,27 @@
-import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { access, readFile, readdir, writeFile } from 'node:fs/promises';
 import { parse } from 'yaml';
 
 const root = new URL('../', import.meta.url);
-const [gamesYaml, promptMarkdown, screenshots] = await Promise.all([
+const [gamesYaml, promptMarkdown, screenshots, sourcesJson] = await Promise.all([
   readFile(new URL('games.yaml', root), 'utf8'),
   readFile(new URL('02-GPT-6.3-Astra-提示词.md', root), 'utf8'),
   readdir(new URL('assets/screenshots/', root)),
+  readFile(new URL('gallery/source-games.json', root), 'utf8'),
 ]);
 
 const images = new Set(screenshots);
+const sources = JSON.parse(sourcesJson);
+for (const { playPath } of Object.values(sources)) {
+  if (!playPath) continue;
+  if (!/^play\/[\w/-]+\.html$/.test(playPath)) throw new Error('Invalid game path: ' + playPath);
+  await access(new URL(playPath, root));
+}
 const games = parse(gamesYaml).map(({ id, title, url, tags, status, collection, added, note, author, source }) => ({
   id, title, url, tags, status, collection, added, note, author, source,
   image: images.has(id + '.jpg') ? 'assets/screenshots/' + id + '.jpg' : null,
+  playPath: sources[id]?.playPath,
+  sourceRepo: sources[id]?.sourceRepo,
+  revision: sources[id]?.revision,
 }));
 const prompts = [];
 for (const block of promptMarkdown.matchAll(/^\x60{3}yaml\s*\r?\n([\s\S]*?)^\x60{3}\s*$/gm)) {

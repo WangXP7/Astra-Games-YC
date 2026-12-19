@@ -1,0 +1,174 @@
+{
+  "c1-003": {
+    "sourceRepo": "https://github.com/flowith-ai/OpenShanshui",
+    "revision": "a468ff02c67ef5e705d9072b2dd2dfb31346e6f4",
+    "folder": "OpenShanshui",
+    "shallow": true,
+    "playPath": "play/openshanshui/examples/web/index.html"
+  },
+  "c1-012": {
+    "sourceRepo": "https://github.com/danielwh2/ply2d",
+    "revision": "d375859b6950fd9b33c91dbf69a991bbf1e4a784",
+    "folder": "ply2d",
+    "shallow": false
+  },
+  "c1-016": {
+    "sourceRepo": "https://github.com/futsalife24-bot/echo-play",
+    "revision": "f1537ad10fb27f6f9d58bfcf659f362f8255f550",
+    "folder": "echo-play",
+    "shallow": false
+  },
+  "c1-017": {
+    "sourceRepo": "https://github.com/lovisdotio/living-trees",
+    "revision": "8c3b9762c6897098f8768daa1062ee6c2430f416",
+    "folder": "living-trees",
+    "shallow": true
+  },
+  "c2-009": {
+    "sourceRepo": "https://github.com/kevintngo/keyboard-skies",
+    "revision": "981a2278f44415071e70e7864f734fa4f415fbf2",
+    "folder": "keyboard-skies",
+    "shallow": true
+  },
+  "c2-011": {
+    "sourceRepo": "https://github.com/sepehr071/sunflower-drive",
+    "revision": "b8deec2973cef173898fa7a70c870fe4a95ca5f7",
+    "folder": "sunflower-drive",
+    "shallow": false
+  },
+  "c2-014": {
+    "sourceRepo": "https://github.com/kevintngo/stay-tuned",
+    "revision": "86126381b53a03ec54f4270d79b3c3a9a493be31",
+    "folder": "stay-tuned",
+    "shallow": true
+  },
+  "c4-002": {
+    "sourceRepo": "https://github.com/Leonxlnx/Strada",
+    "revision": "49c6e860c5370dbeac152e8b1a59f57cb88c219a",
+    "folder": "Strada",
+    "shallow": true,
+    "playPath": "play/strada/index.html"
+  },
+  "c4-012": {
+    "sourceRepo": "https://github.com/lazyluigi/BaroviAstra",
+    "revision": "63ed102fb823a01f712d5d0069528e47859a1a22",
+    "folder": "BaroviAstra",
+    "shallow": false
+  },
+  "c5-015": {
+    "sourceRepo": "https://github.com/tttu732/dennin",
+    "revision": "4e31cdbb7a43f9dceb188bdf4cfd4caf3a328e56",
+    "folder": "dennin",
+    "shallow": true
+  },
+  "c6-005": {
+    "sourceRepo": "https://github.com/alwayspriyesh/voidbloom",
+    "revision": "fa1d11e9da637755ce01917cfc683129d33512a8",
+    "folder": "voidbloom",
+    "shallow": false
+  },
+  "c6-015": {
+    "sourceRepo": "https://github.com/rezait00/port-solana",
+    "revision": "ad00d51984f33fd63c129d9db6e4d72138b5e38e",
+    "folder": "port-solana",
+    "shallow": false
+  },
+  "c6-016": {
+    "sourceRepo": "https://github.com/sepehr071/interstellar-tars",
+    "revision": "38478242d41a880c4dc0af66e6767fe7bb0457d9",
+    "folder": "interstellar-tars",
+    "shallow": false
+  },
+  "c7-013": {
+    "sourceRepo": "https://github.com/nailai-ai-dll/kowloon",
+    "revision": "53667e065e4a4d75a3680116cae2560dd148b95c",
+    "folder": "kowloon",
+    "shallow": false
+  },
+  "c7-016": {
+    "sourceRepo": "https://github.com/k2s1/paper-snow",
+    "revision": "d7037cbb4679104efe3ab4c144c7663591fcf85d",
+    "folder": "paper-snow",
+    "shallow": false
+  },
+  "c8-015": {
+    "sourceRepo": "https://github.com/kevintngo/starglade-astra",
+    "revision": "e1ea604b9cfb2d5527c40c93f9ec77d96e8e8964",
+    "folder": "starglade-astra",
+    "shallow": false
+  },
+  "c9-012": {
+    "sourceRepo": "https://github.com/immike/SKYRIFT",
+    "revision": "25d8e89398be0aed283698550d14a88425516119",
+    "folder": "SKYRIFT",
+    "shallow": false
+  },
+  "c9-020": {
+    "sourceRepo": "https://github.com/davidhurtadoai/tu-barrio-street-racing",
+    "revision": "2401921528ec21383aa1cfc7a44747e1dc9bff5e",
+    "folder": "tu-barrio-street-racing",
+    "shallow": false
+  },
+  "c10-016": {
+    "sourceRepo": "https://github.com/ezefdeil/el-camino-de-brochero",
+    "revision": "a606a734c56b78e1c4284661cc347d27dfc951d1",
+    "folder": "el-camino-de-brochero",
+    "shallow": false,
+    "playPath": "play/brochero/index.html"
+  },
+  "c11-005": {
+    "sourceRepo": "https://github.com/fanhhh1103/rainy-chinese-alley-3d",
+    "revision": "cb3b3d1fd8fd61575bc28661d1754a0a8217ff42",
+    "folder": "rainy-chinese-alley-3d",
+    "shallow": false
+  },
+  "c11-006": {
+    "sourceRepo": "https://github.com/fanhhh1103/ai-girls-3d-to-pixel-tennis",
+    "revision": "1fcfe561a23d3c4f5d1bbcde3a5071b4339af5fa",
+    "folder": "ai-girls-3d-to-pixel-tennis",
+    "shallow": false
+  },
+  "c12-008": {
+    "sourceRepo": "https://github.com/bebuu-998/astra-vs-neon-tank-battle",
+    "revision": "8d63e23890150f70c49790805fb3acc575dd3d76",
+    "folder": "astra-vs-neon-tank-battle",
+    "shallow": false
+  },
+  "c12-012": {
+    "sourceRepo": "https://github.com/yashasvi0427/afterglow-mumbai",
+    "revision": "2bd0d749cfe4af496121e6ad55a783839289955a",
+    "folder": "afterglow-mumbai",
+    "shallow": false
+  },
+  "c13-005": {
+    "sourceRepo": "https://github.com/satyaxbt/play-windwing",
+    "revision": "22152fd388e281dd5a73e7e4a09221ebdb491e87",
+    "folder": "play-windwing",
+    "shallow": false
+  },
+  "c13-006": {
+    "sourceRepo": "https://gist.github.com/b2c3d1df080fdb04a0f8722119da1b1b",
+    "revision": "111f6da909507b2b3a836c25ae7d2bb45e1065e9",
+    "folder": "siv3d-pinball",
+    "shallow": false
+  },
+  "c14-004": {
+    "sourceRepo": "https://github.com/m4ndingo/games",
+    "revision": "16c8bdafc0b6e10ee0936c7c5a58093457e33c6a",
+    "folder": "mil-hojas",
+    "shallow": false
+  },
+  "c14-014": {
+    "sourceRepo": "https://github.com/AnasLakhani/eat-everything",
+    "revision": "d3d3abd04bc4b00e9f04e47c600c4f47446c0dfc",
+    "folder": "Eat-Everything",
+    "shallow": false,
+    "playPath": "play/eat-everything/index.html"
+  },
+  "c14-019": {
+    "sourceRepo": "https://github.com/thefuturrjfhejh/aurora-atelier",
+    "revision": "5153fe2c1df867f7f07b8b861b76a79a455210f2",
+    "folder": "aurora-atelier",
+    "shallow": false
+  }
+}

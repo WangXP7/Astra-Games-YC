@@ -5,8 +5,8 @@ const make = (tag, className, text) => {
   if (text) node.textContent = text;
   return node;
 };
-const fields = ['search', 'category', 'sort', 'available', 'favorites'].map(byId);
-const [search, category, sort, available, favorites] = fields;
+const fields = ['search', 'category', 'sort', 'available', 'favorites', 'direct'].map(byId);
+const [search, category, sort, available, favorites, direct] = fields;
 const pageSize = 18;
 const storageKey = 'astra-yc-favorites';
 let saved = new Set();
@@ -37,7 +37,24 @@ function externalLink(url, label, className) {
 }
 
 function isAvailable(game) {
-  return /可玩|可访问/.test(game.status) && !/未确认|访问失败|地区限制/.test(game.status);
+  return Boolean(game.playPath) || (/可玩|可访问/.test(game.status) && !/未确认|访问失败|地区限制/.test(game.status));
+}
+
+function playLink(entry, className) {
+  if (entry.playPath) {
+    const link = make('a', className, '直接开玩');
+    link.href = entry.playPath;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    return link;
+  }
+  return externalLink(entry.url, '去玩 ↗', className);
+}
+
+function repositoryLink(entry) {
+  if (!entry.sourceRepo || !entry.revision) return null;
+  const separator = entry.sourceRepo.startsWith('https://gist.github.com/') ? '/' : '/tree/';
+  return externalLink(entry.sourceRepo + separator + entry.revision, '源码基线 ↗', 'quiet');
 }
 
 function searchMatches(entry, query) {
@@ -118,9 +135,11 @@ function showDetail(entry, prompt) {
   if (entry.note) content.append(make('p', 'description', entry.note));
   if (entry.status) content.append(make('p', 'muted', entry.status));
   const actions = make('div', 'detail-actions');
-  const play = externalLink(prompt ? entry.gameUrl : entry.url, '打开入口 ↗', 'primary');
+  const play = prompt ? externalLink(entry.gameUrl, '去玩 ↗', 'primary') : playLink(entry, 'primary');
   const source = externalLink(entry.source, prompt ? '提示词来源 ↗' : '原作者链接 ↗', 'quiet');
+  const repository = prompt ? null : repositoryLink(entry);
   if (play) actions.append(play);
+  if (repository) actions.append(repository);
   if (source) actions.append(source);
   if (prompt) {
     const copy = make('button', 'primary', '复制提示词');
@@ -164,7 +183,7 @@ function card(entry) {
   detail.type = 'button';
   detail.addEventListener('click', () => showDetail(entry, prompt));
   if (!prompt) {
-    const play = externalLink(entry.url, '打开入口 ↗', 'text-button');
+    const play = playLink(entry, 'text-button');
     if (play) action.append(play);
   }
   action.append(detail);
@@ -181,7 +200,8 @@ function render() {
   const entries = data[mode].filter((entry) =>
     (!query || searchMatches(entry, query)) &&
     (!category.value || (prompt ? (entry.kind || '其他') === category.value : entry.tags?.includes(category.value))) &&
-    (prompt || ((!available.checked || isAvailable(entry)) && (!favorites.checked || saved.has(entry.id)))));
+    (prompt || ((!available.checked || isAvailable(entry)) && (!favorites.checked || saved.has(entry.id)) &&
+      (!direct.checked || entry.playPath))));
   if (!prompt && sort.value === 'newest') entries.sort((a, b) => String(b.added || '').localeCompare(String(a.added || '')));
   if (!prompt && sort.value === 'title') entries.sort((a, b) => a.title.localeCompare(b.title, 'zh'));
   const loading = prompt && !promptsLoaded;
@@ -218,7 +238,7 @@ function setMode(next, scroll) {
       else node.removeAttribute('aria-current');
     }
   });
-  for (const id of ['available-field', 'favorites-field', 'sort-field']) byId(id).hidden = mode === 'prompts';
+  for (const id of ['available-field', 'favorites-field', 'direct-field', 'sort-field']) byId(id).hidden = mode === 'prompts';
   search.placeholder = mode === 'prompts' ? '搜索提示词标题、作者或类别' : '搜索作品、作者或标签';
   options();
   render();
@@ -249,7 +269,7 @@ function reset() {
   search.value = '';
   category.value = '';
   sort.value = 'default';
-  available.checked = favorites.checked = false;
+  available.checked = favorites.checked = direct.checked = false;
   pageLimit = pageSize;
   render();
 }
