@@ -1,0 +1,12 @@
+{
+  "name": "astra-games-yc-gallery",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "dev": "node scripts/serve-site.mjs"
+  },
+  "devDependencies": {
+    "yaml": "2.8.3"
+  }
+}
