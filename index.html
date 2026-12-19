@@ -49,19 +49,20 @@
         </div>
         <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" aria-label="搜索目录" placeholder="搜索作品、作者或标签"></label>
       </div>
+      <div id="quick-tags" class="quick-tags" aria-label="常用游戏类型"></div>
       <div class="filters">
         <div class="selects">
           <label><span id="filter-label">分类</span><select id="category"></select></label>
           <label id="sort-field"><span>排序</span><select id="sort"><option value="default">直接开玩优先</option><option value="catalog">合集顺序</option><option value="newest">最近收录</option><option value="title">标题</option></select></label>
         </div>
-        <div class="toggles"><label id="direct-field"><input id="direct" type="checkbox"> 直接开玩</label><label id="available-field"><input id="available" type="checkbox"> 仅可访问</label><label id="favorites-field"><input id="favorites" type="checkbox"> 我的收藏</label></div>
+        <div class="toggles"><label id="direct-field"><input id="direct" type="checkbox"> 直接开玩</label><label id="available-field"><input id="available" type="checkbox"> 仅可访问</label><label id="screenshots-field"><input id="screenshots" type="checkbox"> 有截图</label><label id="favorites-field"><input id="favorites" type="checkbox"> 我的收藏</label></div>
       </div>
       <ul id="entries" class="grid"></ul>
       <p id="empty" hidden>没有符合条件的内容。<button id="reset" type="button">清除筛选</button></p>
       <button id="more" class="more" type="button" hidden>加载更多 ↓</button>
       <noscript>请启用 JavaScript，或<a href="https://github.com/WangXP7/Astra-Games-YC">查看 GitHub 合集</a>。</noscript>
     </section>
-    <footer><span>ASTRA / YC / YQ / XP</span><a href="https://github.com/WangXP7/Astra-Games-YC">项目仓库 ↗</a><a href="https://github.com/WangXP7/Astra-Games-YC/tree/game-sources">游戏源码基线 ↗</a><a href="https://momozi1996.github.io/ai-games/">原合集站点 ↗</a></footer>
+    <footer><span>ASTRA / YC / YQ / XP</span><a href="https://github.com/WangXP7/Astra-Games-YC">项目仓库 ↗</a><a href="https://github.com/WangXP7/Astra-Games-YC/tree/game-sources">游戏源码基线 ↗</a><a href="https://github.com/WangXP7/Astra-Games-YC/blob/main/docs/cover-credits.md">封面来源 ↗</a><a href="https://momozi1996.github.io/ai-games/">原合集站点 ↗</a></footer>
   </main>
   <dialog id="detail" aria-labelledby="detail-title">
     <form method="dialog"><button type="submit" class="close" aria-label="关闭详情">×</button></form>

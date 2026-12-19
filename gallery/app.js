@@ -5,8 +5,10 @@ const make = (tag, className, text) => {
   if (text) node.textContent = text;
   return node;
 };
-const fields = ['search', 'category', 'sort', 'available', 'favorites', 'direct'].map(byId);
-const [search, category, sort, available, favorites, direct] = fields;
+const fields = ['search', 'category', 'sort', 'available', 'favorites', 'direct', 'screenshots'].map(byId);
+const [search, category, sort, available, favorites, direct, screenshots] = fields;
+const quickTags = byId('quick-tags');
+const commonTags = ['竞速', '探索', '解谜', '动作', '模拟', '3D'];
 const pageSize = 18;
 const storageKey = 'astra-yc-favorites';
 let saved = new Set();
@@ -42,13 +44,13 @@ function isAvailable(game) {
 
 function playLink(entry, className) {
   if (entry.playPath) {
-    const link = make('a', className, '直接开玩');
+    const link = make('a', className + ' play-direct', '直接开玩');
     link.href = entry.playPath;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     return link;
   }
-  return externalLink(entry.url, '去玩 ↗', className);
+  return externalLink(entry.url, '去玩 ↗', className + ' play-external');
 }
 
 function repositoryLink(entry) {
@@ -75,6 +77,18 @@ function options() {
   [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh'))
     .forEach(([key, count]) => category.add(new Option(key + ' (' + count + ')', key)));
   if (counts.has(selected)) category.value = selected;
+  if (mode !== 'games') return;
+  quickTags.replaceChildren(...['', ...commonTags.filter((tag) => counts.has(tag))].map((tag) => {
+    const button = make('button', '', tag || '全部');
+    button.type = 'button';
+    button.dataset.category = tag;
+    button.addEventListener('click', () => {
+      category.value = tag;
+      pageLimit = pageSize;
+      render();
+    });
+    return button;
+  }));
 }
 
 function statusChip(entry) {
@@ -113,12 +127,14 @@ function imageFor(entry) {
   return image;
 }
 
-function placeholderMark() {
+function coverPlaceholder(entry) {
+  const fallback = make('div', 'cover-fallback');
   const image = make('img', 'cover-symbol');
   image.src = 'gallery/x-mark.svg';
   image.alt = '';
   image.width = image.height = 48;
-  return image;
+  fallback.append(image, make('span', 'cover-tag', entry.image ? '截图暂不可用' : '暂无截图'));
+  return fallback;
 }
 
 function showDetail(entry, prompt) {
@@ -167,8 +183,14 @@ function card(entry) {
   const body = make('div', 'card-body');
   if (!prompt) {
     const cover = make('div', entry.image ? 'cover' : 'cover no-image');
-    if (entry.image) cover.append(imageFor(entry));
-    else cover.append(placeholderMark(), make('span', 'cover-tag', entry.tags?.[0] || '互动作品'));
+    if (entry.image) {
+      const image = imageFor(entry);
+      image.addEventListener('error', () => {
+        cover.classList.add('no-image');
+        image.replaceWith(coverPlaceholder(entry));
+      }, { once: true });
+      cover.append(image);
+    } else cover.append(coverPlaceholder(entry));
     cover.append(bookmark(entry));
     item.append(cover);
   }
@@ -202,13 +224,14 @@ function render() {
     (!query || searchMatches(entry, query)) &&
     (!category.value || (prompt ? (entry.kind || '其他') === category.value : entry.tags?.includes(category.value))) &&
     (prompt || ((!available.checked || isAvailable(entry)) && (!favorites.checked || saved.has(entry.id)) &&
-      (!direct.checked || entry.playPath))));
+      (!direct.checked || entry.playPath) && (!screenshots.checked || entry.image))));
   if (!prompt && sort.value === 'default') entries.sort((a, b) => Number(Boolean(b.playPath)) - Number(Boolean(a.playPath)));
   if (!prompt && sort.value === 'newest') entries.sort((a, b) => String(b.added || '').localeCompare(String(a.added || '')));
   if (!prompt && sort.value === 'title') entries.sort((a, b) => a.title.localeCompare(b.title, 'zh'));
   const loading = prompt && !promptsLoaded;
   byId('entries').classList.toggle('prompt-grid', prompt);
   byId('entries').replaceChildren(...entries.slice(0, pageLimit).map(card));
+  for (const button of quickTags.children) button.setAttribute('aria-pressed', button.dataset.category === category.value);
   byId('result-count').textContent = loading ? '正在读取提示词' : entries.length + ' 项结果';
   byId('empty').hidden = loading || entries.length > 0;
   byId('more').hidden = entries.length <= pageLimit;
@@ -240,7 +263,9 @@ function setMode(next, scroll) {
       else node.removeAttribute('aria-current');
     }
   });
-  for (const id of ['available-field', 'favorites-field', 'direct-field', 'sort-field']) byId(id).hidden = mode === 'prompts';
+  for (const id of ['available-field', 'favorites-field', 'direct-field', 'screenshots-field', 'sort-field', 'quick-tags']) {
+    byId(id).hidden = mode === 'prompts';
+  }
   search.placeholder = mode === 'prompts' ? '搜索提示词标题、作者或类别' : '搜索作品、作者或标签';
   options();
   render();
@@ -271,7 +296,7 @@ function reset() {
   search.value = '';
   category.value = '';
   sort.value = 'default';
-  available.checked = favorites.checked = direct.checked = false;
+  available.checked = favorites.checked = direct.checked = screenshots.checked = false;
   pageLimit = pageSize;
   render();
 }
