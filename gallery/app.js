@@ -95,6 +95,14 @@ function imageFor(entry) {
   return image;
 }
 
+function placeholderMark() {
+  const image = make('img', 'cover-symbol');
+  image.src = 'gallery/x-mark.svg';
+  image.alt = '';
+  image.width = image.height = 48;
+  return image;
+}
+
 function showDetail(entry, prompt) {
   const dialog = byId('detail');
   const content = byId('detail-content');
@@ -140,7 +148,7 @@ function card(entry) {
   if (!prompt) {
     const cover = make('div', entry.image ? 'cover' : 'cover no-image');
     if (entry.image) cover.append(imageFor(entry));
-    else cover.append(make('span', 'cover-symbol', '✳'), make('span', 'cover-tag', entry.tags?.[0] || '互动作品'));
+    else cover.append(placeholderMark(), make('span', 'cover-tag', entry.tags?.[0] || '互动作品'));
     cover.append(bookmark(entry));
     item.append(cover);
   }

@@ -23,7 +23,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .top { border-bottom: 1px solid var(--line); }
 .top-inner { min-height: 66px; display: flex; align-items: center; gap: clamp(22px, 5vw, 70px); }
 .brand { display: inline-flex; align-items: center; gap: .37em; font-size: 16px; font-weight: 850; letter-spacing: .07em; white-space: nowrap; }
-.brand-mark { color: var(--accent); font-size: 25px; line-height: 1; }
+.brand-mark { width: 25px; height: 25px; flex: none; }
 .brand-light, .muted, .repo, nav a, footer { color: var(--muted); }
 nav { display: flex; gap: clamp(14px, 3vw, 36px); font-size: 14px; }
 nav a[aria-current], nav a:hover, footer a:hover, .repo:hover { color: var(--ink); }
@@ -33,6 +33,7 @@ nav a[aria-current], nav a:hover, footer a:hover, .repo:hover { color: var(--ink
 .kicker { margin: 0; font-size: 13px; font-weight: 800; letter-spacing: .14em; color: var(--accent); }
 h1 { margin: 14px 0 20px; font-size: clamp(53px, 7vw, 103px); letter-spacing: -.075em; line-height: .99; font-weight: 900; }
 h1 span { color: var(--accent); }
+h1 small { display: block; margin-top: 12px; color: var(--accent); font-size: 16px; line-height: 1.25; letter-spacing: .08em; }
 .intro { max-width: 31ch; margin: 0; color: var(--muted); font-size: 16px; line-height: 1.8; }
 .hero-actions, .detail-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 27px; }
 .primary, .quiet { display: inline-flex; align-items: center; gap: 15px; justify-content: center; min-height: 42px; padding: 9px 15px; border: 1px solid var(--line); border-radius: 7px; font-size: 14px; font-weight: 750; background: transparent; }
@@ -71,7 +72,7 @@ h1 span { color: var(--accent); }
 .cover { position: relative; overflow: hidden; aspect-ratio: 16 / 9; border-bottom: 1px solid var(--line); background: #283833; }
 .cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .no-image { display: grid; place-content: center; gap: 5px; text-align: center; background: radial-gradient(ellipse at 32% 20%, #3e554a, transparent 74%), #26332f; }
-.cover-symbol { color: var(--green); font-size: 52px; line-height: 1; }
+.cover .cover-symbol { width: 48px; height: 48px; margin-inline: auto; }
 .cover-tag { color: #cdd9c7; font-size: 13px; }
 .bookmark { position: absolute; top: 9px; right: 9px; width: 35px; height: 35px; padding: 0; border: 1px solid #59655d; border-radius: 50%; background: #171e1edf; font-size: 20px; }
 .bookmark[aria-pressed="true"] { color: var(--accent); }
@@ -109,7 +110,7 @@ dialog img { width: 100%; max-height: 360px; object-fit: cover; border-radius: 6
   .wrap { width: calc(100% - 26px); }
   .top-inner { min-height: 55px; gap: 11px; }
   .brand { font-size: 13px; }
-  .brand-mark { font-size: 19px; }
+  .brand-mark { width: 19px; height: 19px; }
   nav { gap: 10px; font-size: 12px; }
   .repo { font-size: 11px; }
   .hero { grid-template-columns: 1fr; padding-block: 29px; }
@@ -123,4 +124,8 @@ dialog img { width: 100%; max-height: 360px; object-fit: cover; border-radius: 6
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .card-body { padding: 9px; }
 }
-@media (max-width: 390px) { .grid { grid-template-columns: 1fr; } }
+@media (max-width: 390px) {
+  .grid { grid-template-columns: 1fr; }
+  .top-inner { flex-wrap: wrap; gap: 4px 12px; padding-block: 8px; }
+  nav { order: 1; width: 100%; }
+}
