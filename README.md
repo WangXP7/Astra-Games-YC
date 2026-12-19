@@ -36,3 +36,8 @@ Eat Everything 的 MIT 源码也在本分支中保留了一份普通 Git 快照�
 | mil-hojas | https://github.com/m4ndingo/games | 16c8bdafc0b6e10ee0936c7c5a58093457e33c6a |
 | Eat-Everything | https://github.com/AnasLakhani/eat-everything | d3d3abd04bc4b00e9f04e47c600c4f47446c0dfc |
 | aurora-atelier | https://github.com/thefuturrjfhejh/aurora-atelier | 5153fe2c1df867f7f07b8b861b76a79a455210f2 |
+| the-wandering-house | https://patch.gg/blendi/the-wandering-house | 7b68b82b378cb4ba76bae1ec7eda99a96c17e103 |
+| hydro | https://patch.gg/blendi/hydro | 8ea9b1aa13fe7be63f0ec50f3db6aa6256e5b189 |
+| sierra-water | https://patch.gg/rehan/sierra-water | 263fa89ec0531773bd45fc50d42858929b2a5e01 |
+| tree-lab | https://patch.gg/blendi/tree-lab | a0cd034b6e462af1aaac9a5837825e3af391d586 |
+| supercell | https://patch.gg/blendi/supercell | 7a08c7656170b6951ca86b5fb87a7eb3195241a7 |

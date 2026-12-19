@@ -79,3 +79,18 @@
 [submodule "aurora-atelier"]
 	path = projects/aurora-atelier
 	url = https://github.com/thefuturrjfhejh/aurora-atelier.git
+[submodule "the-wandering-house"]
+	path = projects/the-wandering-house
+	url = https://git.patch.gg/blendi/the-wandering-house.git
+[submodule "hydro"]
+	path = projects/hydro
+	url = https://git.patch.gg/blendi/hydro.git
+[submodule "sierra-water"]
+	path = projects/sierra-water
+	url = https://git.patch.gg/rehan/sierra-water.git
+[submodule "tree-lab"]
+	path = projects/tree-lab
+	url = https://git.patch.gg/blendi/tree-lab.git
+[submodule "supercell"]
+	path = projects/supercell
+	url = https://git.patch.gg/blendi/supercell.git

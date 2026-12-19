@@ -170,5 +170,43 @@
     "revision": "5153fe2c1df867f7f07b8b861b76a79a455210f2",
     "folder": "aurora-atelier",
     "shallow": false
+  },
+  "c2-007": {
+    "sourceRepo": "https://patch.gg/blendi/the-wandering-house",
+    "gitUrl": "https://git.patch.gg/blendi/the-wandering-house.git",
+    "revision": "7b68b82b378cb4ba76bae1ec7eda99a96c17e103",
+    "folder": "the-wandering-house",
+    "shallow": false
+  },
+  "c8-008": {
+    "sourceRepo": "https://patch.gg/blendi/hydro",
+    "gitUrl": "https://git.patch.gg/blendi/hydro.git",
+    "revision": "8ea9b1aa13fe7be63f0ec50f3db6aa6256e5b189",
+    "folder": "hydro",
+    "shallow": false
+  },
+  "c14-006": {
+    "sourceRepo": "https://patch.gg/rehan/sierra-water",
+    "gitUrl": "https://git.patch.gg/rehan/sierra-water.git",
+    "revision": "263fa89ec0531773bd45fc50d42858929b2a5e01",
+    "folder": "sierra-water",
+    "shallow": false,
+    "playPath": "play/sierra-water/index.html"
+  },
+  "c15-013": {
+    "sourceRepo": "https://patch.gg/blendi/tree-lab",
+    "gitUrl": "https://git.patch.gg/blendi/tree-lab.git",
+    "revision": "a0cd034b6e462af1aaac9a5837825e3af391d586",
+    "folder": "tree-lab",
+    "shallow": false,
+    "playPath": "play/tree-lab/index.html"
+  },
+  "c15-014": {
+    "sourceRepo": "https://patch.gg/blendi/supercell",
+    "gitUrl": "https://git.patch.gg/blendi/supercell.git",
+    "revision": "7a08c7656170b6951ca86b5fb87a7eb3195241a7",
+    "folder": "supercell",
+    "shallow": false,
+    "playPath": "play/supercell/index.html"
   }
 }
