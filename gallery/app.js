@@ -203,6 +203,7 @@ function render() {
     (!category.value || (prompt ? (entry.kind || '其他') === category.value : entry.tags?.includes(category.value))) &&
     (prompt || ((!available.checked || isAvailable(entry)) && (!favorites.checked || saved.has(entry.id)) &&
       (!direct.checked || entry.playPath))));
+  if (!prompt && sort.value === 'default') entries.sort((a, b) => Number(Boolean(b.playPath)) - Number(Boolean(a.playPath)));
   if (!prompt && sort.value === 'newest') entries.sort((a, b) => String(b.added || '').localeCompare(String(a.added || '')));
   if (!prompt && sort.value === 'title') entries.sort((a, b) => a.title.localeCompare(b.title, 'zh'));
   const loading = prompt && !promptsLoaded;
