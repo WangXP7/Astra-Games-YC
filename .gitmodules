@@ -1,0 +1,81 @@
+[submodule "OpenShanshui"]
+	path = projects/OpenShanshui
+	url = https://github.com/flowith-ai/OpenShanshui.git
+[submodule "ply2d"]
+	path = projects/ply2d
+	url = https://github.com/danielwh2/ply2d.git
+[submodule "echo-play"]
+	path = projects/echo-play
+	url = https://github.com/futsalife24-bot/echo-play.git
+[submodule "living-trees"]
+	path = projects/living-trees
+	url = https://github.com/lovisdotio/living-trees.git
+[submodule "keyboard-skies"]
+	path = projects/keyboard-skies
+	url = https://github.com/kevintngo/keyboard-skies.git
+[submodule "sunflower-drive"]
+	path = projects/sunflower-drive
+	url = https://github.com/sepehr071/sunflower-drive.git
+[submodule "stay-tuned"]
+	path = projects/stay-tuned
+	url = https://github.com/kevintngo/stay-tuned.git
+[submodule "Strada"]
+	path = projects/Strada
+	url = https://github.com/Leonxlnx/Strada.git
+[submodule "BaroviAstra"]
+	path = projects/BaroviAstra
+	url = https://github.com/lazyluigi/BaroviAstra.git
+[submodule "dennin"]
+	path = projects/dennin
+	url = https://github.com/tttu732/dennin.git
+[submodule "voidbloom"]
+	path = projects/voidbloom
+	url = https://github.com/alwayspriyesh/voidbloom.git
+[submodule "port-solana"]
+	path = projects/port-solana
+	url = https://github.com/rezait00/port-solana.git
+[submodule "interstellar-tars"]
+	path = projects/interstellar-tars
+	url = https://github.com/sepehr071/interstellar-tars.git
+[submodule "kowloon"]
+	path = projects/kowloon
+	url = https://github.com/nailai-ai-dll/kowloon.git
+[submodule "paper-snow"]
+	path = projects/paper-snow
+	url = https://github.com/k2s1/paper-snow.git
+[submodule "starglade-astra"]
+	path = projects/starglade-astra
+	url = https://github.com/kevintngo/starglade-astra.git
+[submodule "SKYRIFT"]
+	path = projects/SKYRIFT
+	url = https://github.com/immike/SKYRIFT.git
+[submodule "tu-barrio-street-racing"]
+	path = projects/tu-barrio-street-racing
+	url = https://github.com/davidhurtadoai/tu-barrio-street-racing.git
+[submodule "el-camino-de-brochero"]
+	path = projects/el-camino-de-brochero
+	url = https://github.com/ezefdeil/el-camino-de-brochero.git
+[submodule "rainy-chinese-alley-3d"]
+	path = projects/rainy-chinese-alley-3d
+	url = https://github.com/fanhhh1103/rainy-chinese-alley-3d.git
+[submodule "ai-girls-3d-to-pixel-tennis"]
+	path = projects/ai-girls-3d-to-pixel-tennis
+	url = https://github.com/fanhhh1103/ai-girls-3d-to-pixel-tennis.git
+[submodule "astra-vs-neon-tank-battle"]
+	path = projects/astra-vs-neon-tank-battle
+	url = https://github.com/bebuu-998/astra-vs-neon-tank-battle.git
+[submodule "afterglow-mumbai"]
+	path = projects/afterglow-mumbai
+	url = https://github.com/yashasvi0427/afterglow-mumbai.git
+[submodule "play-windwing"]
+	path = projects/play-windwing
+	url = https://github.com/satyaxbt/play-windwing.git
+[submodule "siv3d-pinball"]
+	path = projects/siv3d-pinball
+	url = https://gist.github.com/b2c3d1df080fdb04a0f8722119da1b1b.git
+[submodule "mil-hojas"]
+	path = projects/mil-hojas
+	url = https://github.com/m4ndingo/games.git
+[submodule "aurora-atelier"]
+	path = projects/aurora-atelier
+	url = https://github.com/thefuturrjfhejh/aurora-atelier.git
