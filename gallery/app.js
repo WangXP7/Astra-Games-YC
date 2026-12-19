@@ -39,10 +39,24 @@ function externalLink(url, label, className) {
 }
 
 function isAvailable(game) {
-  return Boolean(game.playPath) || (/可玩|可访问/.test(game.status) && !/未确认|访问失败|地区限制/.test(game.status));
+  return Boolean(game.playPath) || (!game.linkKind && /可玩|可访问/.test(game.status) && !/未确认|访问失败|地区限制/.test(game.status));
 }
 
-function externalEntryLabel({ url, status = '' }) {
+const linkLabels = {
+  introduction: ['介绍页', '查看介绍'],
+  login: ['需要登录', '前往登录'],
+  unavailable: ['入口失效', '查看原入口'],
+  unverified: ['试玩未确认', '查看原入口'],
+  blocked: ['访问受限', '查看原入口'],
+  collection: ['游戏合集', '打开合集'],
+  tool: ['工具或演示', '查看演示'],
+  download: ['下载入口', '查看下载'],
+  store: ['商店页面', '查看商店'],
+  source: ['源码入口', '查看源码'],
+};
+
+function externalEntryLabel({ url, status = '', linkKind }) {
+  if (linkKind) return linkLabels[linkKind][1];
   if (/^下载/.test(status) || /^https?:\/\/drive\.google\.com\//i.test(url)) return '查看下载';
   if (/^商店/.test(status)) return '查看商店';
   if (/^官网/.test(status)) return '查看官网';
@@ -102,6 +116,11 @@ function options() {
 }
 
 function statusChip(entry) {
+  if (!entry.playPath && entry.linkKind) {
+    const chip = make('span', 'chip link-status', linkLabels[entry.linkKind][0]);
+    chip.title = entry.linkReason;
+    return chip;
+  }
   const short = entry.status === '可玩' ? '可玩' : isAvailable(entry) ? '页面可访问' : '状态待确认';
   const chip = make('span', 'chip' + (isAvailable(entry) ? ' reachable' : ''), short);
   chip.title = entry.status || short;
@@ -160,7 +179,8 @@ function showDetail(entry, prompt) {
     content.append(image);
   }
   if (entry.note) content.append(make('p', 'description', entry.note));
-  if (entry.status) content.append(make('p', 'muted', entry.status));
+  if (entry.linkReason) content.append(make('p', 'link-notice', entry.linkReason));
+  else if (entry.status) content.append(make('p', 'muted', entry.status));
   const actions = make('div', 'detail-actions');
   const play = prompt ? externalLink(entry.gameUrl, '去玩 ↗', 'primary') : playLink(entry, 'primary');
   const source = externalLink(entry.source, prompt ? '提示词来源 ↗' : '原作者链接 ↗', 'quiet');
@@ -222,6 +242,7 @@ function card(entry) {
   action.append(detail);
   body.append(meta, title);
   if (summary) body.append(make('p', 'summary', summary));
+  if (!prompt && entry.linkReason) body.append(make('p', 'link-notice', entry.linkReason));
   body.append(make('p', 'author', entry.author || ''), action);
   item.append(body);
   return item;
@@ -332,7 +353,7 @@ byId('more').addEventListener('click', () => {
 byId('feature-prev').addEventListener('click', () => showFeature(-1));
 byId('feature-next').addEventListener('click', () => showFeature(1));
 byId('random').addEventListener('click', () => {
-  const choices = data.games.filter((game) => game.status === '可玩');
+  const choices = data.games.filter((game) => game.status === '可玩' && isAvailable(game));
   if (choices.length) showDetail(choices[Math.floor(Math.random() * choices.length)], false);
 });
 
@@ -341,7 +362,7 @@ Promise.all([load('games'), load('stats')]).then(([games, stats]) => {
   byId('game-total').textContent = games.length;
   byId('prompt-total').textContent = stats.prompts;
   features = ['c1-003', 'c1-001', 'c1-004', 'c1-005', 'c1-009']
-    .map((id) => games.find((game) => game.id === id && game.image)).filter(Boolean);
+    .map((id) => games.find((game) => game.id === id && game.image && isAvailable(game))).filter(Boolean);
   showFeature(0);
   setMode(location.hash === '#prompts' ? 'prompts' : 'games', Boolean(location.hash));
 }).catch(showLoadError);

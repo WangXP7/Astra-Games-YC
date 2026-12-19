@@ -1,0 +1,1194 @@
+{
+  "c1-001": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://www.spawn.co/@mattshumer/aftershock/play",
+    "status": "可玩"
+  },
+  "c1-002": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c1-004": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c1-005": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://playkoharu.online/",
+    "status": "可玩"
+  },
+  "c1-006": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c1-007": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c1-008": {
+    "kind": "tool",
+    "http": 200,
+    "reason": "DemoBench 是 4 KB 动画作品展示，可观看演出。"
+  },
+  "c1-009": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c1-010": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c1-011": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c1-013": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c1-014": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c1-015": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c1-016": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c1-017": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c1-018": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c1-019": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c1-020": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c10-001": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c10-002": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c10-003": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c10-004": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c10-005": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c10-006": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c10-007": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c10-008": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c10-009": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c10-010": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c10-011": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c10-012": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c10-013": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c10-014": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c10-015": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c10-017": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c10-018": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c10-019": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c10-020": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-004": {
+    "kind": "collection",
+    "http": 200,
+    "reason": "这是可探索的街机厅，从场景里选择机台。"
+  },
+  "c11-005": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-006": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-007": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-008": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-009": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-010": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-011": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-012": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-013": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-014": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-015": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-016": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-017": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-018": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-019": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c11-020": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c12-001": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c12-002": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c12-003": {
+    "kind": "collection",
+    "http": 200,
+    "reason": "这是 100 款游戏的合集入口，从菜单选择游戏。"
+  },
+  "c12-004": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c12-005": {
+    "kind": "collection",
+    "http": 200,
+    "reason": "这是 7 款小游戏的合集，从页面菜单选择游戏。"
+  },
+  "c12-006": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://coastrushplay.com/play#practice",
+    "status": "页面可访问（免费练习）",
+    "reason": "免费练习无需登录，联机和赛事需要账号。"
+  },
+  "c12-007": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c12-009": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c12-010": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c12-011": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c12-012": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://yashasvi0427.github.io/afterglow-mumbai/play/",
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c12-013": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c12-014": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c12-015": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c12-016": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c12-017": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c12-018": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c12-019": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c12-020": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c13-001": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c13-002": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c13-003": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c13-004": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c13-005": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c13-007": {
+    "kind": "unverified",
+    "http": 200,
+    "reason": "原域名目前打开 Zombie Highway Survival，未确认能进入条目原先收录的双臂首领版本。"
+  },
+  "c13-008": {
+    "kind": "introduction",
+    "http": 200,
+    "reason": "官方介绍页提供启动按钮，但独立试玩地址提示无效或已过期，未找到稳定试玩链接。"
+  },
+  "c13-009": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://nextjs-transport-game.liveblocks.app/",
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c13-010": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c13-011": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c13-012": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://opensource.solo.engineer/inhabitats",
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c13-013": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c13-015": {
+    "kind": "unavailable",
+    "http": 402,
+    "reason": "托管方已停用此部署（HTTP 402），未找到新的官方试玩地址。"
+  },
+  "c13-016": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c13-017": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c13-018": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c13-019": {
+    "kind": "unavailable",
+    "http": 404,
+    "reason": "原链接返回 HTTP 404，未找到新的官方试玩地址。"
+  },
+  "c13-020": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-001": {
+    "kind": "tool",
+    "http": 200,
+    "reason": "这是角色资产编辑工具，没有独立游戏入口。"
+  },
+  "c14-002": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-003": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-004": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-005": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-007": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-008": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-009": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-010": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c14-011": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-012": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-013": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-015": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-016": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c14-017": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-018": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-019": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c14-020": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c15-001": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c15-002": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c15-003": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c15-004": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c15-005": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c15-006": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c15-007": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c15-009": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c15-010": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c15-011": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c15-012": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c15-015": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-001": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-002": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-003": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-004": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-005": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-006": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-007": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-008": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-009": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-010": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-012": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-013": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-014": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-015": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://www.spawn.co/@robot/wake-up/play",
+    "status": "可玩"
+  },
+  "c2-016": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-017": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-018": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c2-019": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://arena.aigame.news/",
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c2-020": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-001": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-002": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-003": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-004": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-005": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-006": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-007": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-008": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://playduskward.com/",
+    "status": "可玩"
+  },
+  "c3-009": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://gulmarg-kashmir.netlify.app/",
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c3-010": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-011": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-012": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-013": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-014": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-015": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-016": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-017": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-018": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c3-019": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://swingverse.app/",
+    "status": "可玩"
+  },
+  "c3-020": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c4-001": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://opengame.io/g/ng6mx6pxhb",
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c4-003": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c4-004": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c4-005": {
+    "kind": "unavailable",
+    "http": 402,
+    "reason": "托管方已停用此部署（HTTP 402），未找到新的官方试玩地址。"
+  },
+  "c4-007": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c4-008": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c4-009": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c4-010": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c4-011": {
+    "kind": "login",
+    "http": 401,
+    "reason": "原站要求登录 ChatGPT 才能访问，未找到免登录试玩地址。"
+  },
+  "c4-012": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c4-013": {
+    "kind": "login",
+    "http": 401,
+    "reason": "原站要求登录 ChatGPT 才能访问，未找到免登录试玩地址。"
+  },
+  "c4-014": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c4-015": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c4-016": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c4-017": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c4-018": {
+    "kind": "login",
+    "http": 401,
+    "reason": "原站要求登录 ChatGPT 才能访问，未找到免登录试玩地址。"
+  },
+  "c4-019": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c4-020": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-001": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-002": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-003": {
+    "kind": "download",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）",
+    "reason": "作者页面只提供 Windows 安装包和预告，未提供浏览器试玩。"
+  },
+  "c5-004": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-005": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c5-006": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-007": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-008": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-009": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-010": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-011": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-012": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-013": {
+    "kind": "introduction",
+    "http": 200,
+    "reason": "作者链接播放录制影片并介绍素材包，未找到 Dune Oasis 的公开交互试玩页。"
+  },
+  "c5-014": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-015": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c5-016": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://www.spawn.co/@tiger/beautiful-lake/play",
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c5-017": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-018": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-019": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c5-020": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c6-001": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-002": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-003": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-004": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-005": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-006": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-007": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-008": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-009": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://oss.zseven.cn/little-detective-club/index.html",
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c6-010": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://oss.zseven.cn/choir/index.html",
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c6-011": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-012": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-013": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-014": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-015": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-016": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-017": {
+    "kind": "blocked",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）",
+    "reason": "公开 Artifact 链接触发访问验证，本次匿名浏览器未能打开作品。"
+  },
+  "c6-018": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-019": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c6-020": {
+    "kind": "collection",
+    "http": 200,
+    "reason": "这是平成游戏合集，从合集菜单选择作品。"
+  },
+  "c7-001": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-002": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-003": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-004": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c7-005": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-006": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-007": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-008": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://neko-rush.nuon9951.chatgpt.site/play",
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c7-009": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-010": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-011": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-012": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-013": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-014": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-015": {
+    "kind": "unavailable",
+    "http": 404,
+    "reason": "原链接返回 HTTP 404，未找到新的官方试玩地址。"
+  },
+  "c7-016": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c7-017": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-018": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-019": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c7-020": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-001": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-002": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c8-003": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-004": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c8-005": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-006": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c8-007": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-008": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-009": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-010": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-011": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-012": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c8-013": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-014": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-015": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-016": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-017": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-018": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c8-019": {
+    "kind": "blocked",
+    "http": 403,
+    "reason": "原站返回浏览器访问验证（HTTP 403），本次无法确认公开试玩。"
+  },
+  "c8-020": {
+    "kind": "unverified",
+    "http": 200,
+    "reason": "Ryft 的作品页可访问，但本次匿名浏览器未加载到播放器，未核实独立试玩页。"
+  },
+  "c9-001": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-002": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-003": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-004": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-005": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-006": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-007": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-008": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-009": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-010": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-011": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://www.spawn.co/@blumsonbros/parkour-with-guns-by-the-blumson-bros/play",
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c9-012": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-013": {
+    "kind": "reachable",
+    "http": 200,
+    "url": "https://omgaigames.com/play/astra-vice",
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c9-014": {
+    "kind": "reachable",
+    "http": 200,
+    "status": "页面可访问（未实际试玩）"
+  },
+  "c9-015": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-016": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-017": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-018": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-019": {
+    "kind": "reachable",
+    "http": 200
+  },
+  "c9-020": {
+    "kind": "reachable",
+    "http": 200
+  }
+}
