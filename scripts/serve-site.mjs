@@ -7,6 +7,7 @@ const types = new Map([
   ['js', 'text/javascript; charset=utf-8'], ['json', 'application/json'],
   ['jpg', 'image/jpeg'], ['svg', 'image/svg+xml'],
   ['png', 'image/png'], ['webp', 'image/webp'], ['mp3', 'audio/mpeg'],
+  ['woff', 'font/woff'], ['woff2', 'font/woff2'],
 ]);
 const port = Number(process.env.PORT || 4180);
 

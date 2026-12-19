@@ -53,6 +53,7 @@ function playLink(entry, className) {
 
 function repositoryLink(entry) {
   if (!entry.sourceRepo || !entry.revision) return null;
+  if (entry.sourceRepo.startsWith('https://patch.gg/')) return externalLink(entry.sourceRepo, 'Patch 源码页 ↗', 'quiet');
   const separator = entry.sourceRepo.startsWith('https://gist.github.com/') ? '/' : '/tree/';
   return externalLink(entry.sourceRepo + separator + entry.revision, '源码基线 ↗', 'quiet');
 }

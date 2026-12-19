@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141b1c">
+  <meta name="description" content="Chase a tornado across open farmland in a 4×4, inspect the wind inside the funnel or ride a weather balloon above the storm.">
+  <title>SUPERCELL · Field unit 07</title>
+  <link rel="icon" href="./assets/mark-B6ZzixOo.svg" type="image/svg+xml">
+  
+<style>#ui{display:none!important}body[data-warming] #world{visibility:hidden}body.hiding #world{cursor:grab}</style>  <script type="module" crossorigin src="./assets/index-aCVBUfvC.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BZjwxwIB.css">
+</head>
+<body data-warming>
+  <canvas id="world" aria-label="Storm chase in a live three-dimensional landscape" tabindex="0"></canvas>
+  <div id="ui">
+    <header>
+      <a class="brand" href="./" aria-label="Back to the four showcases" title="Back to the showcases">
+        <img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%20fill='none'%20stroke='%23ffb255'%20stroke-width='3.3'%20stroke-linecap='round'%3e%3cpath%20d='M4%2012c4-9%2021-10%2030-4%204%203%202%206-4%207L9%2017c-5%20.5-8-3-5-5ZM5%2023l24-2c4-.4%205%202%202%204l-13%208c-3%202-4%204-3%205M10%2029l7-.6'/%3e%3c/svg%3e" alt="" width="35" height="35">
+        <span>SUPERCELL</span>
+      </a>
+      <div class="tools">
+        <button id="pause" class="tool" title="Freeze weather and vehicle (P)" aria-label="Pause simulation" aria-pressed="false"></button>
+        <button id="mute" class="tool" title="Toggle sound (M)" aria-label="Enable sound" aria-pressed="false"></button>
+        <button id="photo" class="tool" title="Open field camera (K) · C for a quick photo" aria-label="Open field camera" aria-keyshortcuts="K">
+          <svg viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2Z"/><circle cx="12" cy="13" r="4.1"/></svg>
+        </button>
+        <button id="storm" class="tool" title="Storm controls (G)" aria-controls="weatherPanel" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4"/><circle cx="9" cy="7" r="2.1"/><circle cx="15" cy="17" r="2.1"/></svg>
+          <span>Storm</span>
+        </button>
+        <button id="help" class="tool" title="Controls and settings (Esc)" aria-controls="helpPanel" aria-expanded="false" aria-label="Menu">
+          <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </header>
+    <aside id="section" aria-label="Vortex cross section" hidden>
+      <div class="sectionTitle">
+        <button id="foldSection" class="fold" aria-expanded="true" title="Show or hide the legend">Flow cutaway</button><output id="sectionDepth" for="flow depth"></output>
+        <button id="endSection" class="close" title="Turn off cutaway (X)" aria-label="Turn off cutaway">×</button>
+      </div>
+      <input id="depth" type="range" aria-label="Cut depth" min=".01" max="1" step=".01" value=".58">
+      <div id="fields" role="group" aria-label="Section layer">
+        <button data-field="pressure" title="Pressure deficit relative to ambient air">Pressure</button>
+        <button data-field="lift" title="Vertical velocity">Lift</button>
+        <button data-field="traces" title="Wind paths alone">Paths</button>
+      </div>
+      <div id="fieldScale">
+        <div class="legendLabel"><span id="fieldName"></span><span id="fieldUnits"></span></div>
+        <div class="legend"><span id="scaleMin"></span><i></i><span id="scaleMax"></span></div>
+      </div>
+      <div class="legendLabel"><span>Horizontal wind</span><span>m/s</span></div>
+      <div class="legend" id="windScale"><span>0</span><i></i><span>80+</span></div>
+      <div class="sectionPlayback">
+        <button id="slow" title="Toggle slow motion (J)" aria-pressed="false">Slow motion</button>
+        <button id="sectionPause" title="Freeze or resume (P)">Freeze</button>
+      </div>
+      <button id="dye" title="Release two rings of tracers at 155 m (I)" aria-keyshortcuts="I" aria-pressed="false"><span id="dyeAction">Release tracers</span><span aria-hidden="true">I</span></button>
+      <div id="dyeReadings" hidden aria-label="Mean tracer heights">
+        <span>Outer <b id="outerAltitude"></b></span><span>Inner <b id="innerAltitude"></b></span>
+      </div>
+      <button id="orbitSection">Inspect in orbit <span aria-hidden="true">↗</span></button>
+    </aside>
+    <svg id="leader" aria-hidden="true" hidden>
+      <path/>
+      <g><circle r="8"/><circle r="2.5"/></g>
+    </svg>
+    <aside id="probe" aria-label="Virtual probe" hidden>
+      <div class="probeTitle">
+        <button id="foldProbe" class="fold" aria-expanded="true" title="Show or hide the parcel details">Virtual probe</button><span id="sampleHeight"></span>
+        <button id="homeProbe" title="Return probe to the middle of the section at 120 m" aria-label="Reset probe">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/></svg>
+        </button>
+      </div>
+      <div id="measurements">
+        <div class="sample" id="pressureRow"><span>Pressure</span><span><b id="samplePressure"></b> hPa</span></div>
+        <div class="sample"><span>Deficit</span><span><b id="sampleDeficit"></b> hPa</span></div>
+        <div class="legendLabel" id="profileLabel"><span id="profileName"></span><span id="profileRange"></span></div>
+        <div id="profileWrap">
+          <svg id="profilePlot" viewBox="0 0 200 56" preserveAspectRatio="none" aria-hidden="true">
+            <path id="plotGrid" d="M0 5H200M0 28H200M0 51H200M100 3V54"/>
+            <path id="plotFill"/><path id="plotLine"/>
+            <path id="plotCursor"/><circle r="2.8" id="plotMarker"/>
+          </svg>
+          <input id="probeOffset" aria-label="Probe across section" type="range" min="-1.55" max="1.55" step=".01">
+        </div>
+        <div class="sample"><span>Horizontal</span><span><b id="sampleSpeed"></b> m/s</span></div>
+        <div class="sample"><span>Vertical</span><span><b id="sampleLift"></b> m/s</span></div>
+        <div class="sample"><span>Temperature</span><span><b id="sampleTemp"></b> °C</span></div>
+        <div class="sample"><span>Humidity</span><span><b id="sampleHumidity"></b> %</span></div>
+        <div class="sample"><span>Liquid water</span><span><b id="sampleLiquid"></b> g/kg</span></div>
+        <p id="probeHint">Tap the section to move the probe</p>
+      </div>
+      <p id="noSection" hidden>No active vortex</p>
+    </aside>
+    <section id="weatherPanel" class="panel" aria-label="Storm controls" hidden>
+      <div class="panelTitle"><h2>Storm controls</h2><button class="close" aria-label="Close storm controls">×</button></div>
+      <label for="site">Location
+        <select id="site"><option value="">Choose a site</option><option value="road">Chase road</option><option value="south">South ridge</option><option value="grain">Hart Grain</option><option value="east">East approach</option><option value="lake">Reservoir · sunset</option></select>
+      </label>
+      <label id="bankRow" for="bank" hidden>Shore view
+        <select id="bank"><option value="">Choose a view</option><option value="dock">Fishing pier</option><option value="low">Waterline</option><option value="cove">East cove</option><option value="walk">On foot</option></select>
+      </label>
+      <label for="mood">Light
+        <select id="mood"><option value="day">Day</option><option value="sunset">Sunset</option><option value="dusk">Dusk</option><option value="night">Night</option></select>
+      </label>
+      <label for="type">Funnel
+        <select id="type"><option value="">Automatic</option><option value="cone">Cone</option><option value="wedge">Wedge</option><option value="rope">Rope</option><option value="multi">Multiple vortices</option></select>
+      </label>
+      <div class="cutawayTools">
+        <div class="cutawayRow">
+          <button id="cutaway" aria-pressed="false" aria-controls="cutRange" title="Flow cutaway (X)"><i aria-hidden="true"></i>Flow cutaway</button>
+          <button id="inspect" title="Show wind inside the funnel from orbit">Inspect ↗</button>
+        </div>
+        <div class="range" id="cutRange" hidden>
+          <label for="flow">Cut depth<output for="flow">58%</output></label>
+          <input type="range" id="flow" min=".01" max="1" step=".01" value=".58">
+        </div>
+      </div>
+      <div class="range">
+        <label for="phase">Life cycle <span id="phaseLabel"></span><button type="button" id="auto" aria-pressed="true">Auto</button></label>
+        <input type="range" id="phase" min="0" max="1" step="0.002" value="0.35">
+        <div class="rangeGuide"><span>Forms</span><span>Matures</span><span>Fades</span></div>
+      </div>
+      <div class="range"><label for="wind">Wind <output for="wind">100%</output></label><input id="wind" type="range" min="0" max="2" value="1" step="0.05"></div>
+      <div class="range"><label for="temperature">Inflow temperature <output for="temperature"></output></label><input id="temperature" type="range" min="10" max="38" value="24" step="0.5"></div>
+      <div class="range"><label for="humidity">Relative humidity <output for="humidity"></output></label><input id="humidity" type="range" min=".5" max=".97" value=".775" step=".005"></div>
+      <div id="sounding">
+        <div title="Height at which lifted inflow would saturate outside the vortex"><span>Condensation level</span><span id="lcl"></span></div>
+        <div title="Lowest saturation on the main axis"><span>Funnel base</span><span id="cloudBase"></span></div>
+      </div>
+      <div class="range"><label for="rain">Rain <output for="rain">100%</output></label><input id="rain" type="range" min="0" max="2" value="1" step="0.05"></div>
+      <div class="range"><label for="lightning">Lightning <output for="lightning">55%</output></label><input id="lightning" type="range" min="0" max="1" value=".55" step="0.05"></div>
+      <label for="rate">Simulation speed
+        <select id="rate"><option value="0.15">0.15×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+      </label>
+      <div class="actions"><button id="strike">Lightning strike</button><button id="reset">Restart</button></div>
+    </section>
+    <section id="helpPanel" class="panel" aria-label="Field manual" hidden>
+      <div class="panelTitle"><h2>Field manual</h2><button class="close" aria-label="Close menu">×</button></div>
+      <button id="record" data-after-record title="Record or stop a gameplay clip (F9)">Record clip</button>
+      <div id="touchManual">
+        <p>Use the arrows to move. Drag to look, pinch to zoom and double-tap to track the storm. In Cab, look right to tap the radar and the switches above it. Tap Balloon to fly above the clouds, then Clean view to hide the balloon. After hiding the controls, tap the scene once to bring them back.</p>
+        <div class="actions" id="cabActions"><button id="touchDoor">Step out</button><button id="touchRadar">Radar scale</button></div>
+        <div class="actions"><button id="touchTrack">Track storm</button><button id="touchLight">Headlights</button></div>
+        <div class="actions"><button id="touchWipe">Wipers</button><button id="touchPhoto">Large photo</button></div>
+        <div class="actions"><button id="touchReset">Recover truck</button><button id="touchHide">Hide controls</button></div>
+      </div>
+      <div class="keyList">
+        <span>Drive or move</span><div><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></div>
+        <span>Look around · zoom</span><div><kbd>Drag</kbd><kbd>Wheel</kbd></div>
+        <span>Brake · crouch · slow flight</span><div><kbd>Space</kbd></div>
+        <span>Step out or climb in</span><div><kbd>E</kbd></div>
+        <span>Cab or chase view</span><div><kbd>V</kbd></div>
+        <span>Wipers · lights · radar</span><div><kbd>B</kbd><kbd>L</kbd><kbd>Z</kbd></div>
+        <span>Change light</span><div><kbd>N</kbd></div>
+        <span>Flow cutaway · close orbit</span><div><kbd>X</kbd><kbd>6</kbd></div>
+        <span>Release tracers in cutaway</span><div><kbd>I</kbd></div>
+        <span>Pier camera · walk</span><div><kbd>Z</kbd></div>
+        <span>Balloon · clean view</span><div><kbd>7</kbd><kbd>Z</kbd></div>
+        <span>Run or fly fast</span><div><kbd>Shift</kbd></div>
+        <span>Descend · ascend</span><div><kbd>Q</kbd><kbd>E</kbd></div>
+        <span>Track storm</span><div><kbd>T</kbd></div>
+        <span>Open field camera</span><div><kbd>K</kbd></div>
+        <span>Save photo · up to 4K</span><div><kbd>C</kbd><kbd>Shift C</kbd></div>
+        <span>Clean still · record clip</span><div><kbd>F8</kbd><kbd>F9</kbd></div>
+        <span>Freeze and explore</span><div><kbd>P</kbd></div>
+        <span>Slow motion</span><div><kbd>J</kbd></div>
+        <span>Recover vehicle</span><div><kbd>R</kbd></div>
+        <span>Hide controls · fullscreen</span><div><kbd>H</kbd><kbd>F</kbd></div>
+      </div>
+      <p id="modelNote">The probe samples an idealized storm. Pressure deficit is relative to the surrounding air at the same height. In Lift, blue marks sinking air and orange marks rising air. All readings are simulated.</p>
+      <label for="quality">Resolution
+        <select id="quality"><option value="auto">Adaptive</option><option value="ultra">Ultra</option><option value="1">Native</option><option value="0.8">80%</option><option value="0.6">60%</option></select>
+      </label>
+      <div class="actions"><button id="tour">Camera tour</button><a href="./">All showcases ↗</a></div>
+    </section>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="touch" aria-label="Touch controls">
+      <div><button data-key="left" aria-label="Left">←</button><button data-key="right" aria-label="Right">→</button></div>
+      <div id="elevation"><button data-key="down" aria-label="Descend">−</button><button data-key="up" aria-label="Ascend">+</button></div>
+      <div><button data-key="back" aria-label="Back">↓</button><button data-key="forward" aria-label="Forward">↑</button></div>
+    </div>
+    <footer>
+      <div id="telemetry">
+        <svg class="compass" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19.5"/><path d="M22 1v4M22 39v4M1 22h4M39 22h4"/><path id="bearing" d="m22 8 5.7 21-5.7-4-5.7 4z"/></svg>
+        <div class="meter"><strong id="range">0.91</strong><small id="rangeUnit">mi away</small></div>
+        <span class="rule"></span>
+        <div class="meter" title="Horizontal wind at camera height"><strong id="windSpeed">—</strong><small>mph wind</small></div>
+      </div>
+      <nav id="views" aria-label="Camera modes"></nav>
+      <button id="balloonLens" class="tool" title="Toggle the weather balloon in the frame (Z)" aria-label="Clean balloon camera" aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/><circle cx="12" cy="12" r="3.4"/></svg>
+        <span id="lensLabel">Clean view</span><kbd>Z</kbd>
+      </button>
+      <button id="pierLens" class="tool" title="Switch between the tripod and walking the pier (Z)" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14q2.2-3 4.5 0t4.5 0 4.5 0 4.5 0M3 19q2.2-3 4.5 0t4.5 0 4.5 0 4.5 0M5 10a7 7 0 0 1 14 0"/></svg>
+        <span id="pierLabel">Pier cam</span><kbd>Z</kbd>
+      </button>
+      <div id="speed"><strong id="velocity">0</strong><small id="unit">mph</small></div>
+    </footer>
+    <div id="tip"></div>
+  </div>
+  <div id="failure" hidden><h1>SUPERCELL</h1><p id="reason"></p><a href="./">Back to the showcases</a></div>
+  <noscript>This experience needs JavaScript and WebGL 2.</noscript>
+</body>
+</html>
