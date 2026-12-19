@@ -190,7 +190,7 @@
 - id: c1-017
   collection: 1
   title: 风吹 4 万片树叶
-  url: https://github.com/lovisdotio/living-trees
+  url: https://living-forest.vercel.app/index.html
   tags:
   - 艺术实验
   - 自然
@@ -199,6 +199,7 @@
   added: '2026-12-13'
   note: 4 万片树叶实时风吹模拟，开源
   author: lovisdotio
+  source: https://github.com/lovisdotio/living-trees
 - id: c1-018
   collection: 1
   title: 飞蛾电台歌剧
@@ -2793,7 +2794,7 @@
   - 坦克
   - 模型对照
   - 源码
-  status: 访问失败（不等于永久失效）
+  status: 源码页可访问（本地运行）
   added: '2026-12-17'
   note: 两个模型分别写纯JS神经网络互相对战；这是对照实验源码，不能把Neon分工算为Astra独立作品。
   author: bebu
@@ -3140,7 +3141,7 @@
 - id: c13-014
   collection: 13
   title: 海隙 · Tidefall（下载目录）
-  url: https://github.com/win4r/Tidefall
+  url: https://github.com/win4r/Tidefall/releases
   tags:
   - Godot
   - 科幻冒险

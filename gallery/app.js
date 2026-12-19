@@ -42,6 +42,16 @@ function isAvailable(game) {
   return Boolean(game.playPath) || (/可玩|可访问/.test(game.status) && !/未确认|访问失败|地区限制/.test(game.status));
 }
 
+function externalEntryLabel({ url, status = '' }) {
+  if (/^下载/.test(status) || /^https?:\/\/drive\.google\.com\//i.test(url)) return '查看下载';
+  if (/^商店/.test(status)) return '查看商店';
+  if (/^官网/.test(status)) return '查看官网';
+  if (/^源码/.test(status) || /^https?:\/\/(?:www\.)?(?:github\.com|gist\.github\.com|gitlab\.com|codeberg\.org)\//i.test(url)) {
+    return '查看源码';
+  }
+  return '去玩';
+}
+
 function playLink(entry, className) {
   if (entry.playPath) {
     const link = make('a', className + ' play-direct', '直接开玩');
@@ -50,7 +60,7 @@ function playLink(entry, className) {
     link.rel = 'noopener noreferrer';
     return link;
   }
-  return externalLink(entry.url, '去玩 ↗', className + ' play-external');
+  return externalLink(entry.url, externalEntryLabel(entry) + ' ↗', className + ' play-external');
 }
 
 function repositoryLink(entry) {
@@ -154,10 +164,10 @@ function showDetail(entry, prompt) {
   const actions = make('div', 'detail-actions');
   const play = prompt ? externalLink(entry.gameUrl, '去玩 ↗', 'primary') : playLink(entry, 'primary');
   const source = externalLink(entry.source, prompt ? '提示词来源 ↗' : '原作者链接 ↗', 'quiet');
-  const repository = prompt ? null : repositoryLink(entry);
+  const repository = !prompt && (entry.playPath || externalEntryLabel(entry) !== '查看源码') ? repositoryLink(entry) : null;
   if (play) actions.append(play);
   if (repository) actions.append(repository);
-  if (source) actions.append(source);
+  if (source && entry.source !== entry.sourceRepo && entry.source !== entry.url) actions.append(source);
   if (prompt) {
     const copy = make('button', 'primary', '复制提示词');
     const feedback = make('span', 'muted');
