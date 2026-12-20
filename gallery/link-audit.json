@@ -77,85 +77,221 @@
     "http": 200
   },
   "c10-001": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "尝试启动后，本次未能确认已进入可操作的游戏场景。"
   },
   "c10-002": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c10-003": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c10-004": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c10-005": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c10-006": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c10-007": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "尝试点击试玩入口后，本次未能确认进入可操作的游戏场景。"
   },
   "c10-008": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "尝试点击试玩入口后，本次未能确认进入可操作的游戏场景。"
   },
   "c10-009": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c10-010": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c10-011": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c10-012": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c10-013": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c10-014": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c10-015": {
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
+  },
+  "c10-016": {
     "kind": "reachable",
-    "http": 200
+    "launch": {
+      "result": "playable",
+      "entry": "本站",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c10-017": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c10-018": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c10-019": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c10-020": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c11-004": {
     "kind": "collection",
@@ -163,78 +299,194 @@
     "reason": "这是可探索的街机厅，从场景里选择机台。"
   },
   "c11-005": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "启动后页面停在加载阶段，本次未进入可操作的游戏场景。"
   },
   "c11-006": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "启动后页面停在加载阶段，本次未进入可操作的游戏场景。"
   },
   "c11-007": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c11-008": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c11-009": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c11-010": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c11-011": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c11-012": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c11-013": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c11-014": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c11-015": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面显示公寓导览界面，但场景加载时本次未能确认可操作。"
   },
   "c11-016": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "尝试点击试玩入口后，本次未能确认进入可操作的游戏场景。"
   },
   "c11-017": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "点击 Play Now 后，Playgama 页面仍停留在游戏和相关推荐区域，本次未确认进入可驾驶场景。"
   },
   "c11-018": {
     "kind": "reachable",
     "http": 200
   },
   "c11-019": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "启动后页面停在加载阶段，本次未进入可操作的游戏场景。"
   },
   "c11-020": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "尝试启动后，本次未能确认已进入可操作的游戏场景。"
   },
   "c12-001": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c12-002": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c12-003": {
     "kind": "collection",
@@ -242,9 +494,15 @@
     "reason": "这是 100 款游戏的合集入口，从菜单选择游戏。"
   },
   "c12-004": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c12-005": {
     "kind": "collection",
@@ -252,85 +510,207 @@
     "reason": "这是 7 款小游戏的合集，从页面菜单选择游戏。"
   },
   "c12-006": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
     "url": "https://coastrushplay.com/play#practice",
-    "status": "页面可访问（免费练习）",
-    "reason": "免费练习无需登录，联机和赛事需要账号。"
+    "status": "试玩未确认",
+    "reason": "免费练习入口无需登录，但本次启动后仍停在练习说明页。联机和赛事需要账号。",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    }
   },
   "c12-007": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c12-009": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c12-010": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c12-011": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c12-012": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
     "url": "https://yashasvi0427.github.io/afterglow-mumbai/play/",
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c12-013": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c12-014": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c12-015": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c12-016": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c12-017": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c12-018": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c12-019": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "尝试点击试玩入口后，本次未能确认进入可操作的游戏场景。"
   },
   "c12-020": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c13-001": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c13-002": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "尝试点击试玩入口后，本次未能确认进入可操作的游戏场景。"
   },
   "c13-003": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "启动后页面停在加载阶段，本次未进入可操作的游戏场景。"
   },
   "c13-004": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c13-005": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c13-007": {
     "kind": "unverified",
@@ -343,28 +723,61 @@
     "reason": "官方介绍页提供启动按钮，但独立试玩地址提示无效或已过期，未找到稳定试玩链接。"
   },
   "c13-009": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
     "url": "https://nextjs-transport-game.liveblocks.app/",
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c13-010": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c13-011": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c13-012": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
     "url": "https://opensource.solo.engineer/inhabitats",
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c13-013": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c13-015": {
     "kind": "unavailable",
@@ -372,16 +785,37 @@
     "reason": "托管方已停用此部署（HTTP 402），未找到新的官方试玩地址。"
   },
   "c13-016": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c13-017": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "尝试启动后，本次未能确认已进入可操作的游戏场景。"
   },
   "c13-018": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c13-019": {
     "kind": "unavailable",
@@ -389,8 +823,15 @@
     "reason": "原链接返回 HTTP 404，未找到新的官方试玩地址。"
   },
   "c13-020": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c14-001": {
     "kind": "tool",
@@ -398,122 +839,316 @@
     "reason": "这是角色资产编辑工具，没有独立游戏入口。"
   },
   "c14-002": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "启动后页面停在加载阶段，本次未进入可操作的游戏场景。"
   },
   "c14-003": {
     "kind": "reachable",
     "http": 200
   },
   "c14-004": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c14-005": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c14-007": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "启动后页面停在加载阶段，本次未进入可操作的游戏场景。"
   },
   "c14-008": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c14-009": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c14-010": {
     "kind": "reachable",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "可玩",
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    }
   },
   "c14-011": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c14-012": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "尝试点击试玩入口后，本次未能确认进入可操作的游戏场景。"
   },
   "c14-013": {
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
+  },
+  "c14-014": {
     "kind": "reachable",
-    "http": 200
+    "launch": {
+      "result": "playable",
+      "entry": "本站",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c14-015": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c14-016": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c14-017": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面停在下载游戏程序阶段，本次未进入深圳或星海远征场景。"
   },
   "c14-018": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c14-019": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面停在 Preparing the coast… 加载画面，本次未进入驾驶场景。"
   },
   "c14-020": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c15-001": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c15-002": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c15-003": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "点击「Грати」后页面仍显示模式和游玩菜单，本次未确认进入游戏。"
   },
   "c15-004": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c15-005": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c15-006": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c15-007": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面停在 Packing school bags… 加载画面，本次未进入可操作场景。"
   },
   "c15-009": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c15-010": {
     "kind": "reachable",
     "http": 200
   },
   "c15-011": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c15-012": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "login",
+    "http": 200,
+    "launch": {
+      "result": "login",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "需要登录",
+    "reason": "点击 Play 后，PlayDrop 弹出登录窗口，要求使用 Apple、Google、X 或用户名登录，未能以访客身份进入游戏。"
   },
   "c15-015": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "尝试从 Play 按钮进入后仍显示主菜单，本次未确认进入可操作场景。"
   },
   "c2-001": {
     "kind": "reachable",
@@ -586,10 +1221,16 @@
     "http": 200
   },
   "c2-019": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
     "url": "https://arena.aigame.news/",
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "尝试启动后，本次未能确认已进入可操作的游戏场景。"
   },
   "c2-020": {
     "kind": "reachable",
@@ -630,10 +1271,15 @@
     "status": "可玩"
   },
   "c3-009": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
     "url": "https://gulmarg-kashmir.netlify.app/",
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩"
+    },
+    "reason": "启动入口连接超时或中断，本次未能核实是否可玩。"
   },
   "c3-010": {
     "kind": "reachable",
@@ -664,12 +1310,26 @@
     "http": 200
   },
   "c3-017": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c3-018": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c3-019": {
     "kind": "reachable",
@@ -678,22 +1338,58 @@
     "status": "可玩"
   },
   "c3-020": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "点击 Play Veyra 后停在 Calling the Winds 加载画面，本次未进入飞行场景。"
   },
   "c4-001": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
     "url": "https://opengame.io/g/ng6mx6pxhb",
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
+  },
+  "c4-002": {
+    "kind": "reachable",
+    "launch": {
+      "result": "playable",
+      "entry": "本站",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c4-003": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c4-004": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "本次打开的是 Starcream 的科学模型与计算结果页面，未找到游戏启动入口。"
   },
   "c4-005": {
     "kind": "unavailable",
@@ -701,20 +1397,46 @@
     "reason": "托管方已停用此部署（HTTP 402），未找到新的官方试玩地址。"
   },
   "c4-007": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c4-008": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "点击 Enter the painting 后仍显示标题和游戏菜单，本次未确认进入关卡。"
   },
   "c4-009": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩"
+    },
+    "status": "试玩未确认",
+    "reason": "启动入口连接超时或中断，本次未能核实是否可玩。"
   },
   "c4-010": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩"
+    },
+    "status": "试玩未确认",
+    "reason": "启动入口连接超时或中断，本次未能核实是否可玩。"
   },
   "c4-011": {
     "kind": "login",
@@ -722,8 +1444,15 @@
     "reason": "原站要求登录 ChatGPT 才能访问，未找到免登录试玩地址。"
   },
   "c4-012": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c4-013": {
     "kind": "login",
@@ -731,20 +1460,48 @@
     "reason": "原站要求登录 ChatGPT 才能访问，未找到免登录试玩地址。"
   },
   "c4-014": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c4-015": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c4-016": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "选择 Ride Solo 后显示 Entering Chandni Chowk，本次未进入可操作的骑行场景。"
   },
   "c4-017": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c4-018": {
     "kind": "login",
@@ -752,21 +1509,45 @@
     "reason": "原站要求登录 ChatGPT 才能访问，未找到免登录试玩地址。"
   },
   "c4-019": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩"
+    },
+    "reason": "启动入口连接超时或中断，本次未能核实是否可玩。"
   },
   "c4-020": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩"
+    },
+    "status": "试玩未确认",
+    "reason": "启动入口连接超时或中断，本次未能核实是否可玩。"
   },
   "c5-001": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩"
+    },
+    "status": "试玩未确认",
+    "reason": "启动入口连接超时或中断，本次未能核实是否可玩。"
   },
   "c5-002": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c5-003": {
     "kind": "download",
@@ -775,41 +1556,101 @@
     "reason": "作者页面只提供 Windows 安装包和预告，未提供浏览器试玩。"
   },
   "c5-004": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c5-005": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "点击 itch.io 的 Run game 后，试玩框开始加载，本次未确认进入可操作场景。"
   },
   "c5-006": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "尝试点击试玩入口后，本次未能确认进入可操作的游戏场景。"
   },
   "c5-007": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c5-008": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c5-009": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面停在 Loading 启动画面，本次未进入关卡。"
   },
   "c5-010": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c5-011": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c5-012": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c5-013": {
     "kind": "introduction",
@@ -817,104 +1658,258 @@
     "reason": "作者链接播放录制影片并介绍素材包，未找到 Dune Oasis 的公开交互试玩页。"
   },
   "c5-014": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c5-015": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c5-016": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
     "url": "https://www.spawn.co/@tiger/beautiful-lake/play",
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c5-017": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩"
+    },
+    "status": "试玩未确认",
+    "reason": "启动入口连接超时或中断，本次未能核实是否可玩。"
   },
   "c5-018": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c5-019": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c5-020": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "尝试启动后，本次未能确认已进入可操作的游戏场景。"
   },
   "c6-001": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c6-002": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c6-003": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面停在「正在铺上最后一层糖霜…」加载画面，本次未进入赛道。"
   },
   "c6-004": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c6-005": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c6-006": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c6-007": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c6-008": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c6-009": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
     "url": "https://oss.zseven.cn/little-detective-club/index.html",
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c6-010": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
     "url": "https://oss.zseven.cn/choir/index.html",
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "尝试点击试玩入口后，本次未能确认进入可操作的游戏场景。"
   },
   "c6-011": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c6-012": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "启动后页面停在加载阶段，本次未进入可操作的游戏场景。"
   },
   "c6-013": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面停在 Rexblade Loading… 画面，本次未进入对战。"
   },
   "c6-014": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c6-015": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载时显示 Approaching the coast 0%，本次未进入游戏场景。"
   },
   "c6-016": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c6-017": {
     "kind": "blocked",
@@ -923,12 +1918,26 @@
     "reason": "公开 Artifact 链接触发访问验证，本次匿名浏览器未能打开作品。"
   },
   "c6-018": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c6-019": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c6-020": {
     "kind": "collection",
@@ -936,63 +1945,159 @@
     "reason": "这是平成游戏合集，从合集菜单选择作品。"
   },
   "c7-001": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c7-002": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c7-003": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c7-004": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "启动后页面停在加载阶段，本次未进入可操作的游戏场景。"
   },
   "c7-005": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "尝试启动后，本次未能确认已进入可操作的游戏场景。"
   },
   "c7-006": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "启动时游戏资源下载一直显示 0%，本次未进入游戏。"
   },
   "c7-007": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c7-008": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
     "url": "https://neko-rush.nuon9951.chatgpt.site/play",
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c7-009": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c7-010": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c7-011": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c7-012": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c7-013": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "启动后页面停在加载阶段，本次未进入可操作的游戏场景。"
   },
   "c7-014": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c7-015": {
     "kind": "unavailable",
@@ -1002,99 +2107,247 @@
   "c7-016": {
     "kind": "reachable",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "可玩",
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    }
   },
   "c7-017": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c7-018": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c7-019": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c7-020": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c8-001": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c8-002": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c8-003": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "启动时出现登录以保存进度的提示。关闭提示后仍显示游戏介绍，本次未进入可驾驶的地铁场景。"
   },
   "c8-004": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c8-005": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c8-006": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c8-007": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩"
+    },
+    "status": "试玩未确认",
+    "reason": "启动入口连接超时或中断，本次未能核实是否可玩。"
   },
   "c8-008": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩"
+    },
+    "status": "试玩未确认",
+    "reason": "启动入口连接超时或中断，本次未能核实是否可玩。"
   },
   "c8-009": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩"
+    },
+    "status": "试玩未确认",
+    "reason": "启动入口连接超时或中断，本次未能核实是否可玩。"
   },
   "c8-010": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩"
+    },
+    "status": "试玩未确认",
+    "reason": "启动入口连接超时或中断，本次未能核实是否可玩。"
   },
   "c8-011": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩"
+    },
+    "status": "试玩未确认",
+    "reason": "启动入口连接超时或中断，本次未能核实是否可玩。"
   },
   "c8-012": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c8-013": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c8-014": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c8-015": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "尝试启动后，本次未能确认已进入可操作的游戏场景。"
   },
   "c8-016": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "尝试启动后，本次未能确认已进入可操作的游戏场景。"
   },
   "c8-017": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c8-018": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c8-019": {
     "kind": "blocked",
@@ -1107,88 +2360,224 @@
     "reason": "Ryft 的作品页可访问，但本次匿名浏览器未加载到播放器，未核实独立试玩页。"
   },
   "c9-001": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c9-002": {
     "kind": "reachable",
-    "http": 200
+    "http": 200,
+    "launch": {
+      "result": "playable",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "可玩"
   },
   "c9-003": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c9-004": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c9-005": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c9-006": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c9-007": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "尝试点击试玩入口后，本次未能确认进入可操作的游戏场景。"
   },
   "c9-008": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c9-009": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c9-010": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c9-011": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
     "url": "https://www.spawn.co/@blumsonbros/parkour-with-guns-by-the-blumson-bros/play",
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c9-012": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c9-013": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
     "url": "https://omgaigames.com/play/astra-vice",
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "尝试启动后，本次未能确认已进入可操作的游戏场景。"
   },
   "c9-014": {
-    "kind": "reachable",
+    "kind": "unverified",
     "http": 200,
-    "status": "页面可访问（未实际试玩）"
+    "status": "试玩未确认",
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c9-015": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c9-016": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "尝试启动后，本次未能确认已进入可操作的游戏场景。"
   },
   "c9-017": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c9-018": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   },
   "c9-019": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面已打开，本次未能找到可操作的试玩入口。"
   },
   "c9-020": {
-    "kind": "reachable",
-    "http": 200
+    "kind": "unverified",
+    "http": 200,
+    "launch": {
+      "result": "unverified",
+      "entry": "外部试玩",
+      "http": 200
+    },
+    "status": "试玩未确认",
+    "reason": "页面加载了游戏画面或启动界面，本次未能确认有可操作的游戏场景。"
   }
 }

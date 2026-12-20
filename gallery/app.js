@@ -116,7 +116,7 @@ function options() {
 }
 
 function statusChip(entry) {
-  if (!entry.playPath && entry.linkKind) {
+  if (entry.linkKind) {
     const chip = make('span', 'chip link-status', linkLabels[entry.linkKind][0]);
     chip.title = entry.linkReason;
     return chip;
